@@ -1692,6 +1692,6 @@ class OnboardingActivity : BaseActivity() {
         private const val AUDIO_BACKEND_AUDIOTRACK = "AudioTrack"
         // Names the car step offers that are not car brands: the head unit make itself and
         // the app's own name. Lowercase, compared against a lowercased input.
-        private val NOT_A_MANUFACTURER = setOf("google", "open headunit")
+        private val NOT_A_MANUFACTURER = setOf("google", "kemudi", "open headunit")
     }
 }

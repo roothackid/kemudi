@@ -6,15 +6,15 @@ body:
   - type: markdown
     attributes:
       value: |
-        Please fill out the details below and **attach an Open Headunit log** whenever possible.
-        See [Capturing Logs](https://github.com/andreknieriem/open-headunit/wiki/Capturing-Logs#option-a-export-from-the-app) (`Settings → Logging → Log Level: Verbose → Start Capture`, reproduce the issue, then **Export Log**).
+        Please fill out the details below and **attach a Kemudi log** whenever possible.
+        To capture one: in the app's Settings set **Log Level** to Verbose, tap **Start Capturing Logs**, reproduce the issue, then tap **Export Logs**. The exported file is named `OHU_Log_*.txt`.
 
   - type: input
     id: ohu_version
     attributes:
-      label: Open Headunit Version
-      description: Exact version shown in Settings (e.g. 4.1.0-beta3, 4.0.0) and flavor (GitHub / Play Store)
-      placeholder: "4.1.0-beta3 (GitHub)"
+      label: Kemudi Version
+      description: Exact version shown in Settings (e.g. 0.1.0) and flavor (GitHub / Play Store)
+      placeholder: "0.1.0 (GitHub)"
     validations:
       required: true
 
@@ -56,7 +56,7 @@ body:
     id: description
     attributes:
       label: What happened?
-      description: Describe the issue clearly and mention if it worked on a previous Open Headunit version.
+      description: Describe the issue clearly and mention if it worked on a previous Kemudi version.
     validations:
       required: true
 
@@ -86,5 +86,5 @@ body:
       options:
         - label: I tested on the latest release or beta
           required: false
-        - label: I attached an exported Open Headunit log (`OHU_Log_*.txt`)
+        - label: I attached an exported Kemudi log (`OHU_Log_*.txt`)
           required: false

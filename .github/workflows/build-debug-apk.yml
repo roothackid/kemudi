@@ -47,6 +47,6 @@ jobs:
       - name: Upload debug APK
         uses: actions/upload-artifact@v7
         with:
-          name: open-headunit-github-debug
+          name: kemudi-github-debug
           path: app/build/outputs/apk/github/debug/*.apk
           if-no-files-found: error

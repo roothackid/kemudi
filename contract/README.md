@@ -1,6 +1,6 @@
-# Automating Open Headunit
+# Automating Kemudi
 
-Open Headunit can be driven from Tasker, MacroDroid, a launcher shortcut or `adb`, and it reports
+Kemudi can be driven from Tasker, MacroDroid, a launcher shortcut or `adb`, and it reports
 what the projection session is doing so a macro can react to it.
 
 ## The one thing that trips everybody up
