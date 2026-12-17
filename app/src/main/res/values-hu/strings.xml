@@ -1261,7 +1261,7 @@
     <string name="playback_focus_mode_never">Soha</string>
     <string name="playback_focus_mode_help">Automatikus: Szünetelteti a fejegység másik lejátszóját (például a rádiót), amíg az Android Auto hangja szól. Ha kiderül, hogy ez ehelyett a telefon saját lejátszását állítja le, ami akkor történik, ha a fejegység a telefon Bluetooth-hangszórója, a funkció leáll, és ezt megjegyzi. Válassza újra ezt a módot, hogy még egyszer megpróbálja.\n\nMindig: Mindig szünetelteti a többi hangot, amíg az Android Auto szól. Ha a zene egy-két másodperc után leáll, amikor a Bluetooth be van kapcsolva, váltson vissza Automatikusra.\n\nSoha: Soha nem nyúl a rendszer hangfókuszához. A fejegység más hangjai továbbra is szólhatnak az Android Auto hangja fölött.</string>
     <string name="playback_focus_mode_static_hint">Ha a Statikus hangfókusz be van kapcsolva, ez attól a pillanattól érvényes, hogy a telefon csatlakozik, és az egész munkamenetben, nem csak lejátszás közben.</string>
-    <string name="github_issues_url">https://kemudi.invalid/issues</string>
+    <string name="github_issues_url">https://github.com/roothackid/kemudi/issues</string>
     <string name="support_rules_english_title">All posts in English</string>
     <string name="boot_loop_paused_title">Vezeték nélküli indítás szüneteltetve</string>
     <string name="boot_loop_paused_generic">Az eszköz háromszor egymás után újraindult, röviddel azután, hogy az Kemudi elindította a vezeték nélküli kapcsolatot, ezért most ki lett kapcsolva. Az USB továbbra is működik. A visszakapcsoláshoz nyissa meg az alkalmazást.</string>

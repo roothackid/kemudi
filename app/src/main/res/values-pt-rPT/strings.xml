@@ -1750,7 +1750,7 @@
     <string name="copied_to_clipboard">Copiado</string>
 
     <!-- Extra keys -->
-    <string name="github_issues_url">https://kemudi.invalid/issues</string>
+    <string name="github_issues_url">https://github.com/roothackid/kemudi/issues</string>
     <string name="support_rules_english_title">All posts in English</string>
     <string name="support_rules_english_desc">Escreva sempre o seu problema em inglês. É a língua que o responsável pelo projeto e a maioria das pessoas que ajudam têm em comum, e uma conversa em várias línguas acaba numa torre de Babel em que ninguém consegue ajudar. Ninguém avalia o seu nível de inglês nem a forma como escreve, por isso não se preocupe com erros. Se ajudar, um tradutor como o Google Tradutor ou o DeepL, ou uma IA como o ChatGPT ou o Claude, pode escrever e melhorar a sua mensagem em inglês.</string>
     <string name="debug_video_fault_injection">Injeção de falhas de vídeo</string>

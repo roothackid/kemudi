@@ -1265,7 +1265,7 @@
     <string name="playback_focus_mode_never">Nooit</string>
     <string name="playback_focus_mode_help">Automatisch: Pauzeert een andere speler op de headunit (bijvoorbeeld de radio) terwijl Android Auto-audio wordt afgespeeld. Als blijkt dat daardoor het afspelen op je telefoon zelf stopt, wat gebeurt wanneer de headunit de Bluetooth-speaker van de telefoon is, doet het dit niet meer en onthoudt het dat. Kies deze modus opnieuw om het nog eens te proberen.\n\nAltijd: Pauzeert andere audio altijd zolang Android Auto speelt. Stopt je muziek na een of twee seconden zodra Bluetooth aan staat, schakel dan terug naar Automatisch.\n\nNooit: Raakt de audiofocus van het systeem nooit aan. Andere audio op de headunit kan blijven doorspelen over Android Auto heen.</string>
     <string name="playback_focus_mode_static_hint">Als Statische audiofocus aan staat, geldt dit vanaf het moment dat de telefoon verbinding maakt en tijdens de hele sessie, en niet alleen terwijl er audio speelt.</string>
-    <string name="github_issues_url">https://kemudi.invalid/issues</string>
+    <string name="github_issues_url">https://github.com/roothackid/kemudi/issues</string>
     <string name="support_rules_english_title">All posts in English</string>
     <string name="boot_loop_paused_title">Draadloos opstarten gepauzeerd</string>
     <string name="boot_loop_paused_generic">Dit apparaat is drie keer achter elkaar opnieuw opgestart kort nadat Kemudi draadloos was gestart. Daarom blijft draadloos deze keer uit. USB werkt nog. Open de app om draadloos weer in te schakelen.</string>

@@ -43,9 +43,9 @@ class AboutFragment : Fragment() {
         sb.append("Android Auto is a trademark of Google LLC. Kemudi is not made by or affiliated with Google.<br/><br/>")
         sb.append(getString(R.string.about_carplay_credit)).append("<br/><br/>")
         sb.append("<h3>Source code, issues and questions</h3>")
-        // TODO(release blocker): replace with the real Kemudi repository address. The AGPL requires
-        // that every user can get the source of exactly this version.
-        sb.append("<a href=\"https://kemudi.invalid/source\">https://kemudi.invalid/source</a><br/><br/>")
+        // The AGPL requires that every user can get the source of exactly this version, so the
+        // repository below must exist, be public and carry a tag for every APK that is handed out.
+        sb.append("<a href=\"https://github.com/roothackid/kemudi\">https://github.com/roothackid/kemudi</a><br/><br/>")
 
         sb.append(parseMarkdownToHtml(readAsset("CHANGELOG.md")))
         sb.append("<br/><br/>")

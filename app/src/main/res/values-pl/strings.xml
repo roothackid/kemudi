@@ -1266,7 +1266,7 @@
     <string name="playback_focus_mode_never">Nigdy</string>
     <string name="playback_focus_mode_help">Automatycznie: Wstrzymuje inne odtwarzacze w stacji (np. radio FM) na czas odtwarzania dźwięku z Android Auto. Jeśli spowoduje to zatrzymanie muzyki na samym telefonie (gdy stacja służy jako głośnik Bluetooth), aplikacja przestanie to robić i zapamięta to zachowanie. Wybierz ten tryb ponownie, aby ponowić próbę.\n\nZawsze: Zawsze wstrzymuje inny dźwięk, gdy gra Android Auto. Jeśli muzyka urywa się po sekundzie lub dwóch przy włączonym Bluetooth, wróć do trybu Automatycznie.\n\nNigdy: Nigdy nie zmienia systemowego skupienia dźwięku. Inny dźwięk w radiu może dalej grać razem z Android Auto.</string>
     <string name="playback_focus_mode_static_hint">Gdy włączone jest Stałe skupienie dźwięku, ustawienie działa od połączenia telefonu przez całą sesję, a nie tylko podczas odtwarzania dźwięku.</string>
-    <string name="github_issues_url">https://kemudi.invalid/issues</string>
+    <string name="github_issues_url">https://github.com/roothackid/kemudi/issues</string>
     <string name="support_rules_english_title">Wszystkie zgłoszenia w języku angielskim</string>
     <string name="boot_loop_paused_title">Uruchamianie łączności bezprzewodowej wstrzymane</string>
     <string name="boot_loop_paused_generic">To urządzenie uruchomiło się ponownie trzy razy z rzędu krótko po tym, jak Kemudi włączyło łączność bezprzewodową, więc tym razem pozostała wyłączona. USB nadal działa. Otwórz aplikację, aby włączyć ją ponownie.</string>

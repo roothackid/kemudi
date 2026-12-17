@@ -5,7 +5,7 @@
 - Home screen: the main button wears the Kemudi accent colour, while the colour of each connection stays on the label, icon and progress bar.
 - Self Mode now has its own steering wheel symbol.
 - Night mode: the setup screens and text buttons are readable now (their contrast was too low).
-- The About screen names Kemudi, its licence and the projects it is based on. The source code address, the update check and the issue links are placeholders until the project has its own addresses.
+- The About screen names Kemudi, its licence and the projects it is based on. The source code address, the update check and the issue links point at Kemudi's own repository, https://github.com/roothackid/kemudi.
 
 ## Open Headunit history
 Everything below was written by the Open Headunit authors before Kemudi existed. Its version numbers are theirs, not Kemudi's.

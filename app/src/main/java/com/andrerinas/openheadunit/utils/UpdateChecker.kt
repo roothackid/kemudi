@@ -83,10 +83,11 @@ data class UpdateInfo(
 
 object UpdateChecker {
     private const val TAG = "UpdateChecker"
-    // TODO(release blocker): point these at the real Kemudi repository. They must never point at the
-    // upstream project, or users would be offered upstream's APK, which has another package and signing key.
-    private const val GITHUB_RELEASES_API = "https://kemudi.invalid/releases?per_page=5"
-    const val GITHUB_RELEASES_WEB = "https://kemudi.invalid/releases"
+    // Kemudi's own repository. These must never point at the upstream project, or users would be
+    // offered upstream's APK, which has another package and signing key. Until the repository exists
+    // and has a release, the check ends with an HTTP error and the user sees no update.
+    private const val GITHUB_RELEASES_API = "https://api.github.com/repos/roothackid/kemudi/releases?per_page=5"
+    const val GITHUB_RELEASES_WEB = "https://github.com/roothackid/kemudi/releases"
 
     fun isPlayStoreInstallation(context: Context): Boolean {
         if (BuildConfig.FLAVOR == "playstore") return true

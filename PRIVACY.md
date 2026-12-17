@@ -13,13 +13,13 @@ This policy applies to the Android application **Kemudi**, published by **[PUBLI
 - **Package name:** `app.kemudi.receiver` (provisional)
 - **Publisher:** [PUBLISHER NAME]
 - **Contact email:** [CONTACT EMAIL]
-- **Source code:** [REPOSITORY ADDRESS]
+- **Source code:** https://github.com/roothackid/kemudi
 
 ## 2. Personal data (to verify)
 
 Kemudi works as a display and input receiver for an Android phone that runs Android Auto. The content shown on screen (maps, music information, messages, contacts) stays on the phone and is handled by Android Auto on that phone, under Google's own privacy policy.
 
-Upstream states that its app collects, stores and shares no personal data. **Verify this for Kemudi** by reading the code and checking which network calls the app makes (for example the update check, which has been pointed at a placeholder address and must be reviewed again before release).
+Upstream states that its app collects, stores and shares no personal data. **Verify this for Kemudi** by reading the code and checking which network calls the app makes (for example the update check, which reads the release list of the repository above from GitHub's API and must be reviewed again before release).
 
 ## 3. Permissions (to verify against the manifest)
 
