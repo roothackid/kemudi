@@ -35,12 +35,17 @@ class AboutFragment : Fragment() {
         val contentText = view.findViewById<TextView>(R.id.about_content_text)
         
         val sb = StringBuilder()
-        sb.append("<b>Special thanks to Mike Reidis for the original idea and android auto protocol and code.</b><br/>")
-        sb.append("<a href=\"https://github.com/mikereidis/headunit\">https://github.com/mikereidis/headunit</a><br/><br/>")
+        sb.append("<b>Kemudi is free software, licensed under the GNU Affero General Public License v3.</b><br/>")
+        sb.append("It is based on Open Headunit by André Rinas and contributors, ")
+        sb.append("<a href=\"https://github.com/andreknieriem/open-headunit\">https://github.com/andreknieriem/open-headunit</a>, ")
+        sb.append("which continues the original Headunit project by Michael A. Reid, ")
+        sb.append("<a href=\"https://github.com/mikereidis/headunit\">https://github.com/mikereidis/headunit</a>.<br/><br/>")
+        sb.append("Android Auto is a trademark of Google LLC. Kemudi is not made by or affiliated with Google.<br/><br/>")
         sb.append(getString(R.string.about_carplay_credit)).append("<br/><br/>")
-        sb.append("<h3>Issues, bugs, and feedback or questions</h3>")
-        sb.append("If you need any help, go to the github page of this app. You will additionally can support me via <a href=\"https://www.paypal.me/anrinas\">Paypal</a><br/>")
-        sb.append("<a href=\"https://github.com/andreknieriem/open-headunit\">https://github.com/andreknieriem/open-headunit</a><br/><br/>")
+        sb.append("<h3>Source code, issues and questions</h3>")
+        // TODO(release blocker): replace with the real Kemudi repository address. The AGPL requires
+        // that every user can get the source of exactly this version.
+        sb.append("<a href=\"https://kemudi.invalid/source\">https://kemudi.invalid/source</a><br/><br/>")
 
         sb.append(parseMarkdownToHtml(readAsset("CHANGELOG.md")))
         sb.append("<br/><br/>")
@@ -52,6 +57,9 @@ class AboutFragment : Fragment() {
 
         contentText.text = fromHtml(sb.toString())
         contentText.movementMethod = android.text.method.LinkMovementMethod.getInstance() // Make links clickable
+        // Kemudi: the theme's link colour is brand_primary, a fill colour that is too dark to read on
+        // the dark card. md_primary changes with the day and night theme.
+        contentText.setLinkTextColor(androidx.core.content.ContextCompat.getColor(requireContext(), R.color.md_primary))
     }
 
     private fun readAsset(fileName: String): String {

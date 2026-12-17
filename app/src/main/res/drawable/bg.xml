@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- Kemudi design tokens: see replica/design (surface-raised/bg night, accent-container/surface day). -->
 <shape xmlns:android="http://schemas.android.com/apk/res/android"
     android:shape="rectangle">
     <gradient
@@ -6,6 +7,6 @@
         android:centerX="0.6"
         android:centerY="0.6"
         android:gradientRadius="620"
-        android:startColor="#296ddb"
-        android:endColor="#030a2a" />
+        android:startColor="#202835"
+        android:endColor="#0e1217" />
 </shape>

@@ -2,7 +2,7 @@
 
 <!--
     Which devices Android offers us as a handler for, and the only filter that runs before the
-    system dialog appears. This used to be <usb-device />, so the OS proposed Open Headunit for
+    system dialog appears. This used to be <usb-device />, so the OS proposed Kemudi for
     every attached device: a flash drive and a Bluetooth audio dongle both raised the prompt on
     hardware. The blacklist cannot help there, because it runs inside the app after the prompt.
 
@@ -49,6 +49,6 @@
     <usb-device vendor-id="21325" product-id="24609" />  <!-- 0x534D:0x6021 MacroSilicon MS9120 -->
     <usb-device vendor-id="21325" product-id="2081" />   <!-- 0x534D:0x0821 MacroSilicon MS912x -->
     <usb-device vendor-id="13407" product-id="37170" />  <!-- 0x345F:0x9132 MacroSilicon MS9132 -->
-    <usb-device class="255" subclass="79" protocol="68" />  <!-- Open Headunit USB display, any ids -->
+    <usb-device class="255" subclass="79" protocol="68" />  <!-- Kemudi USB display, any ids -->
 
 </resources>

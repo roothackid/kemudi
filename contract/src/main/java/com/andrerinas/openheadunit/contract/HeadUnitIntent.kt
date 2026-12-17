@@ -12,7 +12,7 @@ import android.view.KeyEvent
  */
 
 object HeadUnit {
-    const val packageName = "com.andrerinas.headunitrevived"
+    const val packageName = "app.kemudi.receiver"
 }
 
 class KeyIntent(event: KeyEvent): Intent(action) {

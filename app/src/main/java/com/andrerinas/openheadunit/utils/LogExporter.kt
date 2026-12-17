@@ -556,7 +556,7 @@ object LogExporter {
         return try {
             val content = readLogFileForClipboard(logFile)
             val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as ClipboardManager
-            val clip = ClipData.newPlainText("OpenHeadunit Log", content)
+            val clip = ClipData.newPlainText("Kemudi Log", content)
             clipboard.setPrimaryClip(clip)
             AppLog.i("LogExporter: copied ${content.length} chars (${content.toByteArray(Charsets.UTF_8).size} bytes) to clipboard")
             true

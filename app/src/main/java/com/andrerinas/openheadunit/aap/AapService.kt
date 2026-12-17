@@ -2047,7 +2047,7 @@ class AapService : Service() {
 
     private fun setupMediaSession() {
         val mbr = ComponentName(this, MediaButtonReceiver::class.java)
-        mediaSession = MediaSessionCompat(this, "HeadunitRevived", mbr, null).apply {
+        mediaSession = MediaSessionCompat(this, "Kemudi", mbr, null).apply {
             setFlags(
                 MediaSessionCompat.FLAG_HANDLES_MEDIA_BUTTONS or
                     MediaSessionCompat.FLAG_HANDLES_TRANSPORT_CONTROLS
@@ -3062,7 +3062,7 @@ class AapService : Service() {
     /** A partial wake lock with a timeout, or null when the system refuses one. */
     private fun holdCpuFor(ms: Long): PowerManager.WakeLock? = try {
         (getSystemService(Context.POWER_SERVICE) as PowerManager)
-            .newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "OpenHeadunit::ExternalPowerDisconnect")
+            .newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "Kemudi::ExternalPowerDisconnect")
             .apply { setReferenceCounted(false); acquire(ms) }
     } catch (e: Exception) {
         AppLog.w("AapService: external-power disconnect: could not hold the CPU awake for the timer: ${e.message}")
@@ -3682,7 +3682,7 @@ class AapService : Service() {
     private fun acquireWifiLock() {
         val wifiManager = applicationContext.getSystemService(Context.WIFI_SERVICE) as WifiManager
         if (wifiLock == null) {
-            wifiLock = wifiManager.createWifiLock(WifiManager.WIFI_MODE_FULL_HIGH_PERF, "HeadunitRevived:Connection")
+            wifiLock = wifiManager.createWifiLock(WifiManager.WIFI_MODE_FULL_HIGH_PERF, "Kemudi:Connection")
         }
         if (wifiLock?.isHeld == false) {
             wifiLock?.acquire()
@@ -3695,7 +3695,7 @@ class AapService : Service() {
             try {
                 if (lowLatencyWifiLock == null) {
                     lowLatencyWifiLock = wifiManager.createWifiLock(
-                        WifiManager.WIFI_MODE_FULL_LOW_LATENCY, "OpenHeadunit:LowLatency"
+                        WifiManager.WIFI_MODE_FULL_LOW_LATENCY, "Kemudi:LowLatency"
                     ).apply { setReferenceCounted(false) }
                 }
                 if (lowLatencyWifiLock?.isHeld == false) {
@@ -3797,7 +3797,7 @@ class AapService : Service() {
         val pm = getSystemService(Context.POWER_SERVICE) as PowerManager
         bootWakeLock = pm.newWakeLock(
             PowerManager.PARTIAL_WAKE_LOCK,
-            "HeadunitRevived::BootAutoStart"
+            "Kemudi::BootAutoStart"
         ).apply {
             acquire(10 * 60 * 1000L) // 10 minute timeout
         }
@@ -4627,7 +4627,7 @@ class AapService : Service() {
             .setSmallIcon(R.drawable.ic_stat_aa)
             .setPriority(NotificationCompat.PRIORITY_LOW)
             .setOngoing(true)
-            .setContentTitle("Open Headunit")
+            .setContentTitle(getString(R.string.app_name))
             .setContentText(contentText)
             .setContentIntent(PendingIntent.getActivity(
                 this, requestCode, notificationIntent,

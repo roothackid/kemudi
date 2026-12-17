@@ -93,11 +93,14 @@ android {
         // installs, testers) and existing users just get a normal update. Only the display name
         // changed to Open Headunit. The code package and namespace stay openheadunit, so the
         // applicationId deliberately differs from the namespace, like com.google.talk for Hangouts.
-        applicationId = "com.andrerinas.headunitrevived"
+        applicationId = "app.kemudi.receiver" // PROVISIONAL: change before any public release, once the domain is decided
         minSdk = 16
         targetSdk = 36
-        versionCode = 131
-        versionName = "4.2.0"
+        // Kemudi's own numbering, from the first release of the fork. Upstream's were 131 and "4.2.0"
+        // and are not ours to continue. versionCode only ever goes up from here (Play requires it);
+        // the version after the last "_" of the APK name is read back by UpdateLinkPolicy.
+        versionCode = 1
+        versionName = "0.1.0"
         setProperty("archivesBaseName", "${applicationId}_${versionName}")
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         multiDexEnabled = true
@@ -150,7 +153,7 @@ android {
             if (defaultStoreFile != null) {
                 storeFile = defaultStoreFile
             }
-            keyAlias = "headunit-revived"
+            keyAlias = "kemudi"
 
             val keyfile = rootProject.file("key.properties")
             val signingPropsFile = rootProject.file("secrets.properties")

@@ -11,7 +11,7 @@ class AutomationOutputPolicyTest {
     @Test
     fun `a file inside an allowed root may be written`() {
         assertTrue(AutomationOutputPolicy.mayWriteTo("/storage/emulated/0/Download/x.json", roots))
-        assertTrue(AutomationOutputPolicy.mayWriteTo("/storage/emulated/0/Download/OpenHeadunitLogs/a.txt", roots))
+        assertTrue(AutomationOutputPolicy.mayWriteTo("/storage/emulated/0/Download/KemudiLogs/a.txt", roots))
     }
 
     /**
@@ -22,7 +22,7 @@ class AutomationOutputPolicyTest {
     fun `app private storage is refused`() {
         assertFalse(
             AutomationOutputPolicy.mayWriteTo(
-                "/data/data/com.andrerinas.headunitrevived/shared_prefs/settings.xml",
+                "/data/data/app.kemudi.receiver/shared_prefs/settings.xml",
                 roots
             )
         )

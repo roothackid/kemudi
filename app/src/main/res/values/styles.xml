@@ -7,10 +7,16 @@
         <item name="android:windowBackground">@drawable/bg</item>
         <item name="android:windowTranslucentNavigation">false</item>
         <item name="android:windowTranslucentStatus">false</item>
-        <item name="colorPrimary">@color/brand_primary</item>
-        <item name="colorSecondary">@color/brand_primary</item>
-        <item name="colorAccent">@color/brand_primary</item>
-        <item name="android:colorAccent">@color/brand_primary</item>
+        <!-- Kemudi: the theme's primary follows md_primary and md_on_primary, which change with day and
+             night. It was brand_primary, a constant meant as a fill under white text: at night that gave
+             violet text on a dark surface (2.5:1) and, with Material's default on-primary, a dark label
+             on a dark fill (about 1.9:1) on the onboarding buttons. Day looks the same as before. -->
+        <item name="colorPrimary">@color/md_primary</item>
+        <item name="colorOnPrimary">@color/md_on_primary</item>
+        <item name="colorSecondary">@color/md_primary</item>
+        <item name="colorOnSecondary">@color/md_on_primary</item>
+        <item name="colorAccent">@color/md_primary</item>
+        <item name="android:colorAccent">@color/md_primary</item>
         <item name="android:dialogTheme">@style/DarkAlertDialog</item>
         <item name="android:alertDialogTheme">@style/DarkAlertDialog</item>
         <item name="materialAlertDialogTheme">@style/DarkAlertDialog</item>
@@ -68,8 +74,8 @@
     </style>
 
     <style name="DialogButton.Negative" parent="Widget.Material3.Button.TextButton">
-        <item name="android:textColor">@color/brand_primary</item>
-        <item name="colorSecondary">@color/brand_primary</item>
+        <item name="android:textColor">@color/md_primary</item>
+        <item name="colorSecondary">@color/md_primary</item>
     </style>
     <style name="DialogWindowTitle" parent="android:Widget.TextView">
         <item name="android:textColor">@color/text_primary</item>

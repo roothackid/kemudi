@@ -73,7 +73,7 @@ class CarPlayWirelessManager(
             "carplay/airplay",
         ),
     )
-    private val product = CarPlayNativeProduct("Open Headunit", "OpenHeadunit1,1", "Open Headunit", BuildConfig.VERSION_NAME, "1.0")
+    private val product = CarPlayNativeProduct("Kemudi", "Kemudi1,1", "Kemudi", BuildConfig.VERSION_NAME, "1.0")
     private val base64: (String) -> ByteArray = { android.util.Base64.decode(it, android.util.Base64.DEFAULT) }
 
     private val running = AtomicBoolean(false)
@@ -553,7 +553,7 @@ class CarPlayWirelessManager(
             val wifiManager = appContext.getSystemService(Context.WIFI_SERVICE) as? WifiManager
             val info = runCatching { wifiManager?.connectionInfo }.getOrNull()
             val rawSsid = info?.ssid?.trim('"').orEmpty()
-            val ssid = if (rawSsid.isNotEmpty() && rawSsid != "<unknown ssid>") rawSsid else "OpenHeadunit"
+            val ssid = if (rawSsid.isNotEmpty() && rawSsid != "<unknown ssid>") rawSsid else "Kemudi"
             if (rawSsid.isEmpty() || rawSsid == "<unknown ssid>") {
                 AppLog.w("CarPlayWireless: Wi-Fi SSID unavailable (got '$rawSsid'); grant Location permission for exact SSID")
             }

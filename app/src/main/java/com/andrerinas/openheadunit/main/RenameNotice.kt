@@ -25,7 +25,13 @@ object RenameNotice {
 
     fun isShowing(): Boolean = dialog?.isShowing == true
 
+    // Kemudi: switched off. This notice announced upstream's own rename ("Headunit Revived is now ...").
+    // After the global rename its text would claim that Headunit Revived turned into Kemudi, which is
+    // not true. The strings and this class can be deleted once nobody needs them as a reference.
+    private const val ENABLED = false
+
     fun maybeShow(activity: Activity?, settings: Settings) {
+        if (!ENABLED) return
         if (activity == null || ActivityState.isGone(activity)) return
         if (settings.renameNoticeShown) return
         if (dialog?.isShowing == true) return

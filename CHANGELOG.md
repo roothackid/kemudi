@@ -1,4 +1,14 @@
 # Changelog
+### 0.1.0 (2026-12-17)
+- First release of Kemudi, a fork of Open Headunit (GNU AGPL v3) taken from its 4.2.0 release plus later commits. This is a modified version of that software; the upstream history is kept below.
+- New name, application id and signing key, new app icon and splash screen, and a violet colour theme for the day and night looks.
+- Home screen: the main button wears the Kemudi accent colour, while the colour of each connection stays on the label, icon and progress bar.
+- Self Mode now has its own steering wheel symbol.
+- Night mode: the setup screens and text buttons are readable now (their contrast was too low).
+- The About screen names Kemudi, its licence and the projects it is based on. The source code address, the update check and the issue links are placeholders until the project has its own addresses.
+
+## Open Headunit history
+Everything below was written by the Open Headunit authors before Kemudi existed. Its version numbers are theirs, not Kemudi's.
 ### 4.2.1
 - Audio: add opt-in "Maps Audio Only" profile (off by default, across all 26 locales) that keeps system and navigation speech audio while omitting the media sink and hands-free Bluetooth service so music and calls stay on the phone (#1352), thanks to @benzntech
 - Topway: move the `com.ts.MainUI` audio handback broadcast into an opt-in Device-Specific hack (`TopwayAudioHandbackHack`) so Topway units stay on Android Auto when projection opens (#1453, fixes #1431), thanks to @o-jcardenass

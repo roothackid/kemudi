@@ -1,0 +1,62 @@
+Kemudi
+======
+
+Kemudi is free software, licensed under the GNU Affero General Public License,
+version 3. The full text is in the file LICENSE.
+
+Copyright (C) 2026 [COPYRIGHT HOLDER OF THE KEMUDI CHANGES: to be filled in by the project owner]
+
+Kemudi is a MODIFIED VERSION of other software. Under section 5(a) of the AGPL
+this notice states that it was modified, and when.
+
+Modified on 2026-12-15 and after. Changes so far:
+  - renamed to "Kemudi", with a new application id, new display name and
+    new signing key
+  - removed the upstream author's donation links and funding file
+  - changed the About screen, the update checker and the issue links so they no
+    longer point at the upstream project
+  - replaced the README and privacy policy with drafts for Kemudi
+  - new icons, colours and a violet theme; the main button on the home screen
+    uses the Kemudi accent; a new symbol for Self Mode
+  - Kemudi's own version numbers, starting at 0.1.0 (upstream's were 4.2.x)
+The git history of this repository lists every change.
+
+Based on
+--------
+
+  Open Headunit (formerly Headunit Revived)
+  Copyright held by André Rinas and the other contributors named in the
+  source files and in the repository history.
+  License: GNU AGPL v3
+  https://github.com/andreknieriem/open-headunit
+
+  Headunit for Android Auto
+  Copyright 2011-2015 Michael A. Reid
+  License: GNU Affero General Public License, see
+  COPYRIGHT_MICHAEL_REID_GPLv3AFFERO.txt
+  https://github.com/mikereidis/headunit
+
+  CarPlay support, according to the About screen of the upstream project, is
+  based on LIVI by Lasse Heitgres, https://github.com/f-io/LIVI
+  (licence of that work: NOT YET CHECKED)
+
+Third-party libraries
+---------------------
+
+The libraries pulled in through Gradle and the native code in app/src/main/cpp
+carry their own licences. A full list has NOT YET been compiled. It is a
+release task.
+
+Trademarks
+----------
+
+Android Auto is a trademark of Google LLC. Kemudi is not made by, endorsed by
+or affiliated with Google. "Open Headunit", "Headunit Revived" and
+"Headunit Reloaded" are names of other projects and products and are not used
+as names of Kemudi.
+
+Source code
+-----------
+
+Anyone who receives Kemudi can get the complete source code of the exact
+version they received. Repository address: [TO BE FILLED IN]

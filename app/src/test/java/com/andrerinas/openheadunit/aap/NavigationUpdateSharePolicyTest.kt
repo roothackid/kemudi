@@ -6,7 +6,7 @@ import org.junit.Assert.assertTrue
 import org.junit.Test
 
 class NavigationUpdateSharePolicyTest {
-    private val own = "com.andrerinas.headunitrevived"
+    private val own = "app.kemudi.receiver"
 
     @Test
     fun `nothing chosen sends no addressed copy`() {

@@ -1,4 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="ic_launcher_background">#3198EF</color>
+    <!-- PLACEHOLDER: the night surface-raised token. -->
+    <color name="ic_launcher_background">#202835</color>
 </resources>

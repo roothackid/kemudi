@@ -74,7 +74,7 @@ object ScreenPower {
             val pm = context.getSystemService(Context.POWER_SERVICE) as PowerManager
             val flags = PowerManager.SCREEN_BRIGHT_WAKE_LOCK or
                 PowerManager.ACQUIRE_CAUSES_WAKEUP or PowerManager.ON_AFTER_RELEASE
-            pm.newWakeLock(flags, "HeadunitRevived::ExternalPowerWake").acquire(2_000)
+            pm.newWakeLock(flags, "Kemudi::ExternalPowerWake").acquire(2_000)
         } catch (_: Exception) {
         }
     }

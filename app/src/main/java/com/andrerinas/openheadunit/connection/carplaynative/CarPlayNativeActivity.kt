@@ -166,7 +166,7 @@ class CarPlayNativeActivity : SurfaceActivity(), IProjectionView.Callbacks {
                 }
             }
             com.andrerinas.openheadunit.utils.Settings.ExitAction.APP_HOME -> {
-                AppLog.i("CarPlayNativeActivity: OEM return -> Open Headunit home (keeping CarPlay alive)")
+                AppLog.i("CarPlayNativeActivity: OEM return -> Kemudi home (keeping CarPlay alive)")
                 startActivity(
                     Intent(this, com.andrerinas.openheadunit.main.MainActivity::class.java)
                         .addFlags(Intent.FLAG_ACTIVITY_REORDER_TO_FRONT or Intent.FLAG_ACTIVITY_SINGLE_TOP),

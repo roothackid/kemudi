@@ -117,7 +117,7 @@ object CarPlayNativeWiring {
                     aaSessionLive = aaSessionLive(),
                 )
             },
-            product = CarPlayNativeProduct("Open Headunit", "OpenHeadunit1,1", "Open Headunit", BuildConfig.VERSION_NAME, "1.0"),
+            product = CarPlayNativeProduct("Kemudi", "Kemudi1,1", "Kemudi", BuildConfig.VERSION_NAME, "1.0"),
             displaySize = { metrics.widthPixels to metrics.heightPixels },
             densityDpi = { metrics.densityDpi },
             options = { optionsFor(context, app.settings) },

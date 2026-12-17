@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Open Headunit</string>
+    <string name="app_name">Kemudi</string>
     <string name="menu">القائمة</string>
     <string name="settings">الإعدادات</string>
 
@@ -20,7 +20,7 @@
     <string name="no_apps_found">لم يتم العثور على تطبيقات</string>
     <string name="video">Android Auto</string>
     <string name="self_mode">الوضع الذاتي</string>
-    <string name="title">Open Headunit</string>
+    <string name="title">Kemudi</string>
     <string name="remove">إزالة</string>
     <string name="usb">USB</string>
     <string name="wifi">WiFi</string>
@@ -215,7 +215,7 @@
     <string name="aux_output_android_display">شاشة Android أخرى (HDMI وUSB-C)</string>
     <string name="aux_output_network">بث عبر الشبكة</string>
     <string name="aux_output_ms912x">محول USB إلى HDMI (MacroSilicon)</string>
-    <string name="aux_output_usb_display">شاشة USB لـ Open Headunit</string>
+    <string name="aux_output_usb_display">شاشة USB لـ Kemudi</string>
     <string name="aux_output_rtp_push">إرسال RTP إلى عنوان</string>
     <string name="aux_rtp_destination">عنوان المستقبِل</string>
     <string name="aux_rtp_destination_unset">غير محدد</string>
@@ -231,9 +231,9 @@
     <string name="aux_ms912x_format">تنسيق البكسل للمحول</string>
     <string name="aux_ms912x_format_yuv">YUV 4:2:2 (أسرع)</string>
     <string name="aux_ms912x_format_rgb">RGB (أكثر وضوحًا، وليس بدقة 1920x1080)</string>
-    <string name="aux_ms912x_hint_attached">محول MacroSilicon متصل. اختر الوضع الذي تعمل به شاشتك، لأن المحول لا يغيّر مقياس الصورة. عندما يسأل Android، اسمح لتطبيق Open Headunit بفتحه تلقائيًا للاحتفاظ بالإذن.</string>
+    <string name="aux_ms912x_hint_attached">محول MacroSilicon متصل. اختر الوضع الذي تعمل به شاشتك، لأن المحول لا يغيّر مقياس الصورة. عندما يسأل Android، اسمح لتطبيق Kemudi بفتحه تلقائيًا للاحتفاظ بالإذن.</string>
     <string name="aux_ms912x_hint_missing">لا يوجد محول MacroSilicon متصل. تعمل الميزة مع محولات USB إلى HDMI المبنية على MS9120 أو MS912x أو MS9132 (معرّفات USB: 534d:6021 و534d:0821 و345f:9132) وتتطلب Android 5.0 أو أحدث.</string>
-    <string name="aux_usb_display_missing">لا توجد شاشة USB لـ Open Headunit متصلة. يعمل أي جهاز يتبع البروتوكول. الجهاز المرجعي هو Raspberry Pi Zero 2 W يشغّل جهاز الاستقبال في tools/second-screen.</string>
+    <string name="aux_usb_display_missing">لا توجد شاشة USB لـ Kemudi متصلة. يعمل أي جهاز يتبع البروتوكول. الجهاز المرجعي هو Raspberry Pi Zero 2 W يشغّل جهاز الاستقبال في tools/second-screen.</string>
     <string name="aux_usb_display_unread">شاشة USB متصلة ولكن لم تتم قراءتها بعد. انقر أدناه للسماح بالوصول وقراءة حجمها.</string>
     <string name="aux_usb_display_ready">شاشة USB جاهزة: %1$dx%2$d بكثافة %3$d dpi. سيتم الإبلاغ عن هذا الحجم عند الاتصال التالي.</string>
     <string name="aux_usb_display_check">السماح بالوصول وقراءة شاشة USB</string>
@@ -321,7 +321,7 @@
     <string name="usb_auto_connect_description">الاتصال تلقائيا بجهاز USB معروف عند فتح التطبيق.</string>
     <string name="auto_start_bt_label">التشغيل التلقائي عبر البلوتوث</string>
     <string name="auto_start_overlay_missing_hint">لم يتم منح إذن الإظهار فوق التطبيقات الأخرى، لذا سيعرض التشغيل التلقائي إشعارًا بدلًا من فتح الشاشة. اضغط لمنحه.</string>
-    <string name="auto_start_bt_description">فتح Open Headunit تلقائيا عند اتصال جهاز بلوتوث محدد.</string>
+    <string name="auto_start_bt_description">فتح Kemudi تلقائيا عند اتصال جهاز بلوتوث محدد.</string>
     <string name="auto_start_bt_help">يفتح التطبيق عندما يتصل أحد أجهزة Bluetooth المختارة بهذه الوحدة، مثل الهاتف أو Bluetooth السيارة. لا يحدث شيء إذا كان Android Auto متصلًا بالفعل، أو قبل فتح قفل الوحدة للمرة الأولى. بدون «إظهار فوق التطبيقات الأخرى»، يعرض التطبيق إشعارًا بدل الشاشة.</string>
     <string name="auto_start_offer_title">بدء تلقائي؟</string>
     <string name="auto_start_offer_message">هل تريد تشغيل التطبيق تلقائيًا مع هذا الجهاز، %1$s؟</string>
@@ -329,7 +329,7 @@
     <string name="auto_start_offer_no">لا</string>
     <string name="auto_start_offer_countdown">لا خلال %1$d ثانية</string>
     <string name="auto_start_wifi_label">تشغيل تلقائي عبر الواي فاي</string>
-    <string name="auto_start_wifi_description">فتح Open Headunit تلقائياً عند الاتصال بشبكة واي فاي محددة (SSID).</string>
+    <string name="auto_start_wifi_description">فتح Kemudi تلقائياً عند الاتصال بشبكة واي فاي محددة (SSID).</string>
     <string name="auto_start_wifi_help">يفتح التطبيق عندما تنضم هذه الوحدة إلى شبكة Wi-Fi المذكورة في الصف التالي. لا يحدث شيء إذا كان Android Auto متصلًا بالفعل. ابتداءً من Android 8، قد تمنع قيود الخلفية ذلك، لذا أزل التطبيق من تحسين البطارية.</string>
     <string name="auto_start_wifi_ssid_label">اسم شبكة الواي فاي (SSID)</string>
     <string name="auto_start_wifi_ssid_description">البدء فقط عند الاتصال بشبكة Wi-Fi التي تحمل هذا الاسم (SSID).</string>
@@ -339,7 +339,7 @@
     <string name="wifi_ssid_not_set">غير محدد</string>
 
     <string name="listen_for_usb_attach_label">اكتشاف الهاتف أو دونغل AA عند توصيله</string>
-    <string name="listen_for_usb_attach_description">يتيح لنظام Android عرض Open Headunit عند توصيل هاتف أو دونغل Android Auto وتذكّر اختيارك. عند الإيقاف، لا يعرضه Android. استخدم زر USB وأجب عن مربع حوار في كل مرة.</string>
+    <string name="listen_for_usb_attach_description">يتيح لنظام Android عرض Kemudi عند توصيل هاتف أو دونغل Android Auto وتذكّر اختيارك. عند الإيقاف، لا يعرضه Android. استخدم زر USB وأجب عن مربع حوار في كل مرة.</string>
     <string name="listen_for_usb_attach_summary">يتيح لنظام Android عرض هذا التطبيق عند توصيل هاتف أو دونغل.</string>
     <string name="auto_request_usb_permission_label">طلب إذن USB تلقائيًا</string>
     <string name="auto_request_usb_permission_summary">طلب الوصول إلى USB تلقائيًا إذا لم يفتح Android هذا التطبيق عند التوصيل.</string>
@@ -352,12 +352,12 @@
     <string name="auto_start_usb_connect_summary">يبدأ Android Auto عند توصيل هاتف أو دونغل تم اكتشافه.</string>
     <string name="auto_start_usb_connect_needs_detect">فعّل \"%1$s\" في الإعدادات العامة أولًا.</string>
     <string name="auto_start_usb_open_label">فتح التطبيق عند التوصيل</string>
-    <string name="auto_start_usb_open_description">يفتح Open Headunit عند توصيل هاتف أو دونغل. كما يشغّل التطبيق بعد التشغيل أو الإيقاظ للبحث عن هاتف موصول، ويواصل المراقبة بعد الخروج.</string>
+    <string name="auto_start_usb_open_description">يفتح Kemudi عند توصيل هاتف أو دونغل. كما يشغّل التطبيق بعد التشغيل أو الإيقاظ للبحث عن هاتف موصول، ويواصل المراقبة بعد الخروج.</string>
     <string name="auto_start_usb_open_summary">يفتح التطبيق عند توصيل هاتف أو دونغل.</string>
     <string name="auto_start_settings">إعدادات التشغيل التلقائي</string>
     <string name="auto_start_settings_description">تهيئة متى يبدأ التطبيق تلقائياً.</string>
     <string name="auto_start_oem_warning">قد يتطلب هذا الجهاز تفعيل التشغيل التلقائي وإزالة تحسين البطارية أو قيود الخلفية لهذا التطبيق.\n\nفي أجهزة الوسائط المتعددة التي تحتوي على التشغيل السريع (Quick Boot)، قد لا يعمل التشغيل التلقائي. ابحث عن \"DuraSpeed\" في إعدادات النظام وقم بتفعيل هذا التطبيق هناك. في بعض الأجهزة، يكون DuraSpeed مخفياً وقد تحتاج إلى تطبيق مثل \"Hidden Settings\" للعثور عليه. إذا لم يكن لديك DuraSpeed، حاول تعطيل التشغيل السريع.</string>
-    <string name="car_launcher_autostart_info">تم تكوين Open Headunit كمشغل للسيارة. يبدأ تلقائيًا عند تشغيل النظام.</string>
+    <string name="car_launcher_autostart_info">تم تكوين Kemudi كمشغل للسيارة. يبدأ تلقائيًا عند تشغيل النظام.</string>
     <string name="auto_start_on_boot_label">التشغيل عند الإقلاع</string>
     <string name="auto_start_on_boot_description">فتح التطبيق تلقائيًا عند بدء تشغيل الجهاز. يتطلب إذن \"الإظهار فوق التطبيقات الأخرى\" على Android 10+.</string>
     <string name="auto_start_on_boot_background_label">الانتظار في الخلفية</string>
@@ -372,7 +372,7 @@
     <string name="bt_permission_denied_title">مطلوب إذن البلوتوث</string>
     <string name="bt_permission_denied_message">إذن البلوتوث مطلوب لاختيار الأجهزة المقترنة. يرجى منحه في إعدادات التطبيق.</string>
     <string name="overlay_permission_title">إذن البدء في الخلفية</string>
-    <string name="overlay_permission_description">للسماح لـ Open Headunit بالفتح التلقائي عند اتصال البلوتوث، يرجى تفعيل إذن \"الإظهار فوق التطبيقات الأخرى\" في الشاشة التالية.</string>
+    <string name="overlay_permission_description">للسماح لـ Kemudi بالفتح التلقائي عند اتصال البلوتوث، يرجى تفعيل إذن \"الإظهار فوق التطبيقات الأخرى\" في الشاشة التالية.</string>
     <string name="open_settings">الإعدادات</string>
     <string name="wireless_connection_settings">اتصال لاسلكي</string>
     <string name="right_hand_drive">القيادة على اليمين</string>
@@ -474,10 +474,10 @@
     <!-- Info Settings -->
     <string name="category_info">المعلومات</string>
     <string name="about">حول التطبيق والدعم</string>
-    <string name="about_description">الحصول على مزيد من المعلومات حول Open Headunit.</string>
+    <string name="about_description">الحصول على مزيد من المعلومات حول Kemudi.</string>
     <string name="version">الإصدار</string>
     <string name="check_for_updates">التحقق من وجود تحديثات</string>
-    <string name="check_for_updates_description">التحقق مما إذا كان هناك إصدار أحدث من Open Headunit متاحاً.</string>
+    <string name="check_for_updates_description">التحقق مما إذا كان هناك إصدار أحدث من Kemudi متاحاً.</string>
     <string name="checking_for_updates">جارٍ التحقق من وجود تحديثات…</string>
     <string name="update_available_title">تحديث متاح</string>
     <string name="update_available_playstore_message">يتوفر إصدار أحدث (%1$s). يرجى زيارة متجر Google Play لتحديث تطبيقك.</string>
@@ -488,7 +488,7 @@
     <string name="open_play_store">فتح متجر Play</string>
     <string name="open_github_releases">فتح إصدارات GitHub</string>
     <string name="download_apk">تنزيل APK</string>
-    <string name="about_title">حول Open Headunit</string>
+    <string name="about_title">حول Kemudi</string>
     <string name="copyright">© 2025-%d André Rinas</string>
 
     <!-- Safety Disclaimer -->
@@ -499,7 +499,7 @@
         <b>١. التركيز على الطريق</b><br/>
         استخدام هذا البرنامج أثناء القيادة قد يشتت الانتباه ويكون خطيرًا. اجعل القيادة الآمنة أولويتك دائمًا والتزم بأنظمة المرور المحلية. استخدم هذا التطبيق فقط عندما يكون ذلك آمنًا.<br/><br/>
         <b>٢. تحديد المسؤولية</b><br/>
-        يُقدَّم Open Headunit "كما هو" دون أي ضمان من أي نوع. لا يتحمل المطورون أي مسؤولية عن الحوادث أو الأضرار التي تلحق بسيارتك/جهازك أو أي تبعات قانونية ناجمة عن استخدام هذا البرنامج.<br/><br/>
+        يُقدَّم Kemudi "كما هو" دون أي ضمان من أي نوع. لا يتحمل المطورون أي مسؤولية عن الحوادث أو الأضرار التي تلحق بسيارتك/جهازك أو أي تبعات قانونية ناجمة عن استخدام هذا البرنامج.<br/><br/>
         <b>٣. عدم الانتساب</b><br/>
         هذا المشروع مبادرة مفتوحة المصدر مستقلة، وليس له أي صلة أو اعتماد أو ارتباط بشركة Google LLC أو علامة Android Auto التجارية.
      ]]></string>
@@ -563,7 +563,7 @@
     <string name="connection_interrupted_detail">جارٍ إعادة المحاولة…</string>
     <string name="wifi_disconnect_toast">تم قطع اتصال Android Auto: إذا كنت تستخدم AA لاسلكيًا، فعطّل \"التبديل بين الشبكات\" أو \"تسريع الشبكة\" في إعدادات Wi-Fi في الهاتف</string>
     <string name="usb_disconnect_toast">تم قطع اتصال Android Auto: فشل اتصال USB بالهاتف. إذا تكرر ذلك، جرّب كابلًا آخر أو منفذ USB آخر أو موزّع USB.</string>
-    <string name="notification_service_running">Open Headunit قيد التشغيل</string>
+    <string name="notification_service_running">Kemudi قيد التشغيل</string>
     <string name="notification_projection_active">يجري عرض Android Auto</string>
     <string name="shortcut_connect_title">اتصال</string>
     <string name="shortcut_connect_desc">الاتصال تلقائيًا بآخر هاتف</string>
@@ -614,7 +614,7 @@
     <string name="log_source_applog_file">مباشرة إلى الملف</string>
     <string name="log_source_help">يسجّل Logcat أسطر التطبيق مع أسطر النظام. وهذا أنفع ما يكون في تقرير الأخطاء. أما «مباشرة إلى الملف» فيسجّل أسطر التطبيق نفسه فقط، للأجهزة التي لا يسجّل فيها Logcat شيئًا. يتحول التطبيق تلقائيًا إلى «مباشرة إلى الملف» عندما لا يسجّل Logcat شيئًا.</string>
     <string name="log_location">موقع حفظ السجلات</string>
-    <string name="log_location_help">يختار مجلد ملفات السجل. «الافتراضي» يحفظها في مساحة تخزين التطبيق نفسه. «مجلد التنزيلات» يضعها في مجلد OpenHeadunitLogs ضمن التنزيلات. ابتداءً من Android 10، يكون هذا مجلد التنزيلات في مساحة تخزين التطبيق نفسه. قد يطلب التطبيق أولًا إذن التخزين. يحتفظ التطبيق بـ 10 ملفات سجل كحد أقصى.</string>
+    <string name="log_location_help">يختار مجلد ملفات السجل. «الافتراضي» يحفظها في مساحة تخزين التطبيق نفسه. «مجلد التنزيلات» يضعها في مجلد KemudiLogs ضمن التنزيلات. ابتداءً من Android 10، يكون هذا مجلد التنزيلات في مساحة تخزين التطبيق نفسه. قد يطلب التطبيق أولًا إذن التخزين. يحتفظ التطبيق بـ 10 ملفات سجل كحد أقصى.</string>
     <string name="log_location_default">الافتراضي (تخزين التطبيق)</string>
     <string name="log_location_downloads">مجلد التنزيلات</string>
     <string name="start_log_capture">بدء التقاط السجل</string>
@@ -677,7 +677,7 @@
     <string name="show_performance_overlay_description">عرض معدل الإطارات واستخدام المعالج ودرجة الحرارة وعمر الإطار فوق العرض.</string>
     <string name="show_performance_overlay_help">يعرض مربعًا صغيرًا من القراءات المباشرة فوق صورة Android Auto، مثل معدل الإطارات وحمل المعالج ودرجة الحرارة. استخدمه لمعرفة سبب بطء الصورة. اختر القراءات في الصفوف التالية. يظهر المربع على هذه الوحدة فقط، وليس على الهاتف.</string>
     <string name="overlay_permission_required">يتطلب التشغيل التلقائي إذن \'إظهار فوق التطبيقات الأخرى\'</string>
-    <string name="usb_access_needed">لا يملك Open Headunit إذنًا للوصول إلى جهاز USB هذا. اضغط USB للسماح بذلك. إذا فتح تطبيق آخر لهذا الجهاز، فامسح إعداد USB الافتراضي لذلك التطبيق من إعدادات Android.</string>
+    <string name="usb_access_needed">لا يملك Kemudi إذنًا للوصول إلى جهاز USB هذا. اضغط USB للسماح بذلك. إذا فتح تطبيق آخر لهذا الجهاز، فامسح إعداد USB الافتراضي لذلك التطبيق من إعدادات Android.</string>
     <string name="usb_permission_denied">تم رفض إذن USB. اسمح بالوصول إلى USB للاتصال تلقائيًا.</string>
     <string name="use_white_background">استخدام خلفية بيضاء للشاشة الرئيسية</string>
     <string name="reopen_on_reconnection_label">إعادة الفتح عند إعادة الاتصال</string>
@@ -923,7 +923,7 @@
     <string name="settings_backup_saved_to">تم حفظ النسخة الاحتياطية في:\n%1$s</string>
     <string name="share_settings_backup">مشاركة نسخة احتياطية للإعدادات</string>
     <string name="import_settings">استيراد الإعدادات</string>
-    <string name="import_settings_description">استعادة الإعدادات من نسخة احتياطية لـ Open Headunit.</string>
+    <string name="import_settings_description">استعادة الإعدادات من نسخة احتياطية لـ Kemudi.</string>
     <string name="import_settings_app_folder">استيراد من مجلد نسخ التطبيق</string>
     <string name="import_settings_downloads">استيراد من التنزيلات</string>
     <string name="import_settings_choose_file">اختر ملف النسخة الاحتياطية</string>
@@ -931,8 +931,8 @@
     <string name="settings_imported">تم استيراد الإعدادات: %1$d مطبَّقة، %2$d تم تجاوزها</string>
     <string name="settings_import_failed">فشل استيراد الإعدادات: %1$s</string>
     <string name="no_settings_backups_title">لا توجد نسخ احتياطية</string>
-    <string name="no_settings_backups_message">لم يتم العثور على أي نسخ احتياطية لـ Open Headunit في مجلد نسخ التطبيق. صدِّر نسخة احتياطية إلى مجلد نسخ التطبيق أولًا ثم استوردها من هنا.</string>
-    <string name="no_settings_backups_downloads_message">لم يتم العثور على أي نسخ احتياطية لـ Open Headunit في التنزيلات. صدِّر نسخة احتياطية إلى التنزيلات أولًا ثم استوردها من هنا.</string>
+    <string name="no_settings_backups_message">لم يتم العثور على أي نسخ احتياطية لـ Kemudi في مجلد نسخ التطبيق. صدِّر نسخة احتياطية إلى مجلد نسخ التطبيق أولًا ثم استوردها من هنا.</string>
+    <string name="no_settings_backups_downloads_message">لم يتم العثور على أي نسخ احتياطية لـ Kemudi في التنزيلات. صدِّر نسخة احتياطية إلى التنزيلات أولًا ثم استوردها من هنا.</string>
     <string name="no_file_picker_title">لا يوجد منتقي ملفات</string>
     <string name="no_file_picker_message">هذا الجهاز لا يحتوي على منتقي ملفات متوافق. يمكنك استخدام التنزيلات أو مجلد نسخ التطبيق بدلاً من ذلك.</string>
     <string name="storage_permission_denied_backup">تم رفض إذن التخزين. تعذر استخدام التنزيلات.</string>
@@ -1048,7 +1048,7 @@
     <string name="onb_next">التالي</string>
     <string name="onb_skip">تخطي</string>
     <string name="onb_ready_finish">إنهاء</string>
-    <string name="onb_welcome_title">مرحبًا بك في Open Headunit</string>
+    <string name="onb_welcome_title">مرحبًا بك في Kemudi</string>
     <string name="onb_welcome_body">يفحص هذا الإعداد السريع جهازك ويختار لك أفضل إعدادات الفيديو والعرض والوضع الداكن. يمكنك تغيير كل شيء لاحقا في الإعدادات.</string>
     <string name="onb_safety_title">السلامة أولا</string>
     <string name="onb_safety_accept">لقد قرأت الشروط وأوافق عليها</string>
@@ -1169,7 +1169,7 @@
     <string name="support_rules_connection_title">اذكر طريقة الاتصال</string>
     <string name="support_rules_connection_desc">كابل USB، أو محول USB لاسلكي، أو WiFi Direct، أو WiFi (خادم وحدة الرأس)، أو Self Mode. إن كان الاتصال لاسلكيًا، أضف طراز المحول أو الدونغل.</string>
     <string name="support_rules_appversion_title">أرفق إصدار التطبيق</string>
-    <string name="support_rules_appversion_desc">إصدار Open Headunit، المعروض في شاشة حول.</string>
+    <string name="support_rules_appversion_desc">إصدار Kemudi، المعروض في شاشة حول.</string>
     <string name="support_rules_logs_title">أرفق السجلات فور حدوث المشكلة</string>
     <string name="support_rules_logs_desc">انتقل إلى الإعدادات وافتح تبويب متقدم، ثم فعّل وضع التصحيح في قسم تصحيح الأخطاء، وأعد إنتاج المشكلة، ثم اضغط تصدير السجلات مباشرة بعدها حتى يغطي السجل لحظة الخلل لا مجرد بداية التشغيل. أرفق الملف بمشكلتك.</string>
     <string name="support_rules_search_title">لا تكرار</string>
@@ -1180,8 +1180,8 @@
     <string name="support_rules_describe_desc">ما الذي فعلته، وما الذي توقعت حدوثه، وما الذي حدث فعلًا. لقطة شاشة أو مقطع فيديو قصير تساعد كثيرًا في المشكلات المرئية.</string>
     <string name="support_rules_oneissue_title">مشكلة واحدة لكل تقرير</string>
     <string name="support_rules_oneissue_desc">خصص كل تقرير لمشكلة واحدة حتى يمكن تتبعها وإصلاحها. افتح تقارير منفصلة للمشكلات غير المرتبطة ببعضها.</string>
-    <string name="rename_notice_title">اسمنا يتغيّر إلى Open Headunit</string>
-    <string name="rename_notice_message">يزداد Headunit Revived نموًا بفضلك، ويتحوّل إلى مشروع مستقل: Open Headunit. سنطرح الاسم الجديد تدريجيًا خلال التحديثات القادمة، لذا قد ترى الاسم القديم في بعض الأماكن لفترة.\n\nهو التطبيق نفسه، ومن يقف خلفه هم أنفسهم، وتبقى كل إعداداتك كما هي تمامًا.</string>
+    <string name="rename_notice_title">اسمنا يتغيّر إلى Kemudi</string>
+    <string name="rename_notice_message">يزداد Headunit Revived نموًا بفضلك، ويتحوّل إلى مشروع مستقل: Kemudi. سنطرح الاسم الجديد تدريجيًا خلال التحديثات القادمة، لذا قد ترى الاسم القديم في بعض الأماكن لفترة.\n\nهو التطبيق نفسه، ومن يقف خلفه هم أنفسهم، وتبقى كل إعداداتك كما هي تمامًا.</string>
     <string name="rename_notice_button">فهمت</string>
     <string name="aa174_notice_title">تنبيه هام: Android Auto 17.4+</string>
     <string name="aa174_notice_message"><![CDATA[بدءًا من Android Auto 17.4، أجرت Google تغييرات داخلية أدت إلى تعطيل التشغيل التلقائي عبر Wireless Helper بالإضافة إلى وضع Self-Mode الكلاسيكي.<br/><br/><b>الحلول المتاحة:</b><br/><br/><b>1. خادم Headunit Server (وضع المطور):</b><br/>الحل الوحيد المتبقي لوضع Self-Mode! افتح إعدادات مطور Android Auto على هاتفك واضغط على "بدء خادم Headunit Server".<br/><br/><b>2. الوضع الأصلي (Native Mode):</b><br/>يتصل مباشرة عبر Wi-Fi Direct أو نقطة اتصال Headunit.<br/><br/><b>3. محول USB لاسلكي:</b><br/>يوفر محول USB اللاسلكي التجربة الأكثر استقرارًا وسهولة.<br/><br/><b>4. تطبيق Wireless Helper:</b><br/>يستمر في العمل بشكل موثوق لإصدارات Android Auto حتى 17.3.]]></string>
@@ -1213,7 +1213,7 @@
     <string name="perm_write_settings_help">يتيح للتطبيق تشغيل نقطة الاتصال تلقائيًا للاتصالات اللاسلكية.</string>
     <string name="perm_storage_title">التخزين</string>
     <string name="perm_storage_help">مطلوب لنسخ إعداداتك احتياطيًا واستعادتها ولاختيار صورة تحميل مخصصة.</string>
-    <string name="onb_vehicle_help_sideload">عند اختيار علامة سيارة حقيقية، يظهر شعارها أيضًا على زر الخروج في Android Auto، لكن Android Auto يتوقف حينها عن عرض التطبيقات التي ثبّتّها من خارج Play Store. أبقِ \"Google\" أو \"Open Headunit\" إذا كنت تستخدم هذه التطبيقات.</string>
+    <string name="onb_vehicle_help_sideload">عند اختيار علامة سيارة حقيقية، يظهر شعارها أيضًا على زر الخروج في Android Auto، لكن Android Auto يتوقف حينها عن عرض التطبيقات التي ثبّتّها من خارج Play Store. أبقِ \"Google\" أو \"Kemudi\" إذا كنت تستخدم هذه التطبيقات.</string>
     <string-array name="vehicle_brands">
         <item>Google</item>
         <item>Android</item>
@@ -1268,8 +1268,8 @@
     <string name="playback_focus_mode_help">تلقائي: يوقف مشغّلًا آخر على وحدة الرأس (مثل الراديو) مؤقتًا أثناء تشغيل صوت Android Auto. إذا تبيّن أن ذلك يوقف تشغيل الهاتف نفسه، وهذا يحدث عندما تكون وحدة الرأس سماعة Bluetooth للهاتف، يتوقف عن ذلك ويتذكّر الأمر. اختر هذا الوضع مرة أخرى ليجرّب مرة ثانية.\n\nدائمًا: يوقف الصوت الآخر مؤقتًا دائمًا أثناء تشغيل Android Auto. إذا توقفت موسيقاك بعد ثانية أو ثانيتين كلما كان Bluetooth قيد التشغيل، فعُد إلى الوضع التلقائي.\n\nأبدًا: لا يتدخل أبدًا في تركيز الصوت في النظام. قد يستمر تشغيل صوت آخر على وحدة الرأس فوق صوت Android Auto.</string>
     <string name="playback_focus_mode_static_hint">عند تفعيل تركيز الصوت الثابت، يسري هذا من لحظة اتصال الهاتف ويستمر طوال الجلسة، لا أثناء تشغيل الصوت فقط.</string>
     <string name="boot_loop_paused_title">تم إيقاف التشغيل اللاسلكي مؤقتًا</string>
-    <string name="boot_loop_paused_generic">أعاد هذا الجهاز التشغيل ثلاث مرات متتالية بعد وقت قصير من بدء Open Headunit للاتصال اللاسلكي، لذا تُرك الاتصال اللاسلكي متوقفًا هذه المرة. اتصال USB لا يزال يعمل. افتح التطبيق لإعادة تفعيله.</string>
-    <string name="boot_loop_paused_native_wifi_direct">أعاد هذا الجهاز التشغيل ثلاث مرات متتالية بعد وقت قصير من بدء Open Headunit للاتصال اللاسلكي، لذا تُرك الاتصال اللاسلكي متوقفًا هذه المرة. في بعض الوحدات الرئيسية، تتسبب شريحة Wi-Fi في تعطل النظام بالكامل عندما ينضم هاتف إلى شبكة Wi-Fi Direct. جرّب تغيير وضع Android Auto إلى نقطة اتصال الوحدة الرئيسية. اتصال USB لا يزال يعمل.</string>
+    <string name="boot_loop_paused_generic">أعاد هذا الجهاز التشغيل ثلاث مرات متتالية بعد وقت قصير من بدء Kemudi للاتصال اللاسلكي، لذا تُرك الاتصال اللاسلكي متوقفًا هذه المرة. اتصال USB لا يزال يعمل. افتح التطبيق لإعادة تفعيله.</string>
+    <string name="boot_loop_paused_native_wifi_direct">أعاد هذا الجهاز التشغيل ثلاث مرات متتالية بعد وقت قصير من بدء Kemudi للاتصال اللاسلكي، لذا تُرك الاتصال اللاسلكي متوقفًا هذه المرة. في بعض الوحدات الرئيسية، تتسبب شريحة Wi-Fi في تعطل النظام بالكامل عندما ينضم هاتف إلى شبكة Wi-Fi Direct. جرّب تغيير وضع Android Auto إلى نقطة اتصال الوحدة الرئيسية. اتصال USB لا يزال يعمل.</string>
     <string name="vehicle_make_hint">عند اختيار علامة سيارة حقيقية يظهر شعارها على زر الخروج في Android Auto، لكن Android Auto يتوقف حينئذٍ عن إدراج التطبيقات المثبّتة من خارج متجر Play. أعِد الاسم إلى \"Google\" لتظهر هذه التطبيقات من جديد.</string>
     <string name="external_bt_nativeaa">لا يعمل الاتصال اللاسلكي الأصلي على هذه الوحدة</string>
     <string name="external_bt_nativeaa_desc">يقترن هاتفك بوحدة البلوتوث الخاصة بهذه الوحدة (%1$s)، لا بالبلوتوث الذي يوفّره أندرويد للتطبيقات، لذا فإن مصافحة الاتصال اللاسلكي لن تصل إليه أبداً.\n\nلا يمكن لهذا التطبيق الوصول إلى تلك الوحدة إلا عبر خدمة ZJ/ZLink، وهذه الوحدة لا تُشغّل هذه الخدمة. استخدم USB أو أحد أوضاع WiFi بدلاً من ذلك.</string>
@@ -1538,15 +1538,15 @@
     <string name="external_power_screen_off_label">إطفاء الشاشة أيضًا</string>
     <string name="external_power_screen_off_description">تُعتم الشاشة عند غياب الطاقة، بعد انتهاء الجلسة أو عند عدم وجود أي اتصال، وتُضاء مجددًا عند عودة الطاقة.</string>
     <string name="external_power_screen_off_summary">يطفئ الشاشة ما دامت الطاقة مقطوعة.</string>
-    <string name="external_power_grant_label">السماح لـ Open Headunit بإطفاء الشاشة</string>
+    <string name="external_power_grant_label">السماح لـ Kemudi بإطفاء الشاشة</string>
     <string name="external_power_grant_allowed">مسموح</string>
     <string name="external_power_grant_missing">غير مسموح</string>
     <string name="external_power_grant_uninstall_hint">يمنع Android إلغاء التثبيت ما دام هذا الإذن ممنوحًا. أزل الإذن من هنا قبل إلغاء تثبيت التطبيق.</string>
-    <string name="external_power_grant_explanation">يستخدم Open Headunit هذا الإذن لإطفاء الشاشة فقط. ولا يمكنه فتح قفل الجهاز أو قراءة أي شيء.</string>
+    <string name="external_power_grant_explanation">يستخدم Kemudi هذا الإذن لإطفاء الشاشة فقط. ولا يمكنه فتح قفل الجهاز أو قراءة أي شيء.</string>
     <string name="external_power_grant_remove_message">هل تريد إزالة إذن إطفاء الشاشة؟</string>
     <string name="external_power_grant_remove">إزالة</string>
     <string name="screen_off_admin_label">إطفاء الشاشة</string>
-    <string name="screen_off_admin_description">يتيح لـ Open Headunit إطفاء الشاشة عند فقدان الطاقة الخارجية.</string>
+    <string name="screen_off_admin_description">يتيح لـ Kemudi إطفاء الشاشة عند فقدان الطاقة الخارجية.</string>
     <string name="audio_stream_vendor_format">%1$s (%2$d)</string>
     <string name="debug_video_fault_injection">حقن أخطاء الفيديو</string>
     <string name="debug_video_fault_injection_help">للاختبار فقط. يتلف الفيديو الوارد عمدًا لاختبار كيفية تعافي التطبيق. كل وضع يزيل أو يخفي جزءًا مختلفًا من الإطار. يسجل السجل كل عطل. يسري عند الاتصال التالي. اتركه على «Off» للاستخدام العادي لأن الصورة تتشوه.</string>
@@ -1589,8 +1589,8 @@
     <string name="device_specific_pause_projection_reverse">إيقاف عرض Android Auto مؤقتًا عند الرجوع إلى الخلف</string>
     <string name="device_specific_pause_projection_reverse_summary">إيقاف Android Auto مؤقتًا أثناء الرجوع للخلف.</string>
     <string name="pref_enable_floating_button_title">زر التشغيل العائم</string>
-    <string name="pref_enable_floating_button_summary">يعرض زرًا للعودة إلى Open Headunit.</string>
-    <string name="pref_enable_floating_button_help">عرض زر عائم فوق المشغل الأصلي والتطبيقات الأخرى للعودة سريعًا إلى Open Headunit.</string>
+    <string name="pref_enable_floating_button_summary">يعرض زرًا للعودة إلى Kemudi.</string>
+    <string name="pref_enable_floating_button_help">عرض زر عائم فوق المشغل الأصلي والتطبيقات الأخرى للعودة سريعًا إلى Kemudi.</string>
     <string name="pref_floating_button_connection_status_title">مؤشر حالة الاتصال</string>
     <string name="pref_floating_button_connection_status_summary">يُخفِت الزر أثناء اتصال هاتف.</string>
     <string name="pref_floating_button_connection_status_help" formatted="false">يستخدم الشفافية عند عدم الاتصال حين لا يكون هاتف متصلاً، ويتلاشى إلى شفافية الزر العائم أثناء اتصال هاتف. عند 0% يكون الزر مخفيًا ويمرر اللمسات.</string>
@@ -1624,12 +1624,12 @@
     <string name="oem_app_management">إدارة تعارض تطبيقات المصنع (ADB)</string>
     <string name="oem_app_management_help">يبحث عن تطبيقات المصنع في هذه الوحدة التي تستحوذ على اتصالات USB أو Bluetooth قبل هذا التطبيق. يمكنك تعطيل كل منها وإيقافه أو استعادته لاحقًا. يتطلب ذلك صلاحية الجذر أو ADB عبر الشبكة على المنفذ 5555 في هذه الوحدة. هناك خيار يعطّل هذه التطبيقات في كل مرة يبدأ فيها هذا التطبيق.</string>
     <string name="oem_app_management_desc">اكتشاف وتعطيل التطبيقات المتعارضة (Zlink وAutoKit وغيرها).</string>
-    <string name="oem_app_explanation">غالبًا ما تعترض تطبيقات شاشة السيارة الأصلية (مثل Zlink وAutoKit وSpeedPlay) اتصالات USB وبلوتوث، فيتعذّر على Open Headunit الاتصال. يمكنك تعطيلها عبر Root أو Self-ADB (المنفذ 5555).</string>
+    <string name="oem_app_explanation">غالبًا ما تعترض تطبيقات شاشة السيارة الأصلية (مثل Zlink وAutoKit وSpeedPlay) اتصالات USB وبلوتوث، فيتعذّر على Kemudi الاتصال. يمكنك تعطيلها عبر Root أو Self-ADB (المنفذ 5555).</string>
     <string name="oem_app_backend_root">طريقة التنفيذ: روت (su) متاح</string>
     <string name="oem_app_backend_adb">طريقة التنفيذ: Self-ADB متصل (127.0.0.1:5555)</string>
     <string name="oem_app_backend_none">طريقة التنفيذ: لا يوجد. فعّل تصحيح الأخطاء اللاسلكي أو نفّذ \"adb tcpip 5555\"</string>
     <string name="oem_app_autokill_switch">تعطيل تطبيقات المصنع المتعارضة تلقائيًا عند بدء التشغيل</string>
-    <string name="oem_app_autokill_switch_desc">إيقاف التطبيقات والخدمات المتعارضة المعروفة عند بدء تشغيل Open Headunit.</string>
+    <string name="oem_app_autokill_switch_desc">إيقاف التطبيقات والخدمات المتعارضة المعروفة عند بدء تشغيل Kemudi.</string>
     <string name="oem_app_autokill_enabled">التعطيل التلقائي نشط</string>
     <string name="oem_app_none_detected">لم يتم اكتشاف أي تطبيقات مصنع متعارضة.</string>
     <string name="oem_app_btn_commands">الأوامر</string>
@@ -1708,7 +1708,7 @@
     <string name="native_aa_wake_remeasure_done">سيُعاد قياس إيقاظ البلوتوث عند الاتصال التالي.</string>
     <string name="pref_enable_car_launcher_title">الاستخدام كمشغل سيارة</string>
     <string name="pref_enable_car_launcher_summary">يفتح التطبيق بزر الشاشة الرئيسية.</string>
-    <string name="pref_enable_car_launcher_help">يسجّل Open Headunit كتطبيق للشاشة الرئيسية، فيُفتح عند الضغط على زر الصفحة الرئيسية في السيارة أو الوحدة الرئيسية.</string>
+    <string name="pref_enable_car_launcher_help">يسجّل Kemudi كتطبيق للشاشة الرئيسية، فيُفتح عند الضغط على زر الصفحة الرئيسية في السيارة أو الوحدة الرئيسية.</string>
     <string name="pref_set_default_launcher_title">تطبيق الصفحة الرئيسية الافتراضي</string>
     <string name="pref_set_default_launcher_help">يوضح هل هذا التطبيق هو تطبيق الشاشة الرئيسية الافتراضي لهذه الوحدة. المسه لتطلب من النظام جعله الافتراضي. يفتح زر الشاشة الرئيسية هذا التطبيق فقط ما دام هو الافتراضي.</string>
     <string name="pref_default_launcher_status_active">نشط (اضغط للإدارة)</string>
@@ -1797,9 +1797,9 @@
     <string name="home_shortcut_badge">اختصار</string>
     <string name="app_drawer_tab_shortcuts">الاختصارات</string>
     <string name="home_show_favorite_apps">التطبيقات المفضلة على الشاشة الرئيسية</string>
-    <string name="home_show_favorite_apps_description">تطبيقاتك المفضلة أسفل الزر الرئيسي، عندما يكون Open Headunit مشغّل الشاشة الرئيسية لديك</string>
+    <string name="home_show_favorite_apps_description">تطبيقاتك المفضلة أسفل الزر الرئيسي، عندما يكون Kemudi مشغّل الشاشة الرئيسية لديك</string>
     <string name="home_show_widgets">الأدوات على الشاشة الرئيسية</string>
-    <string name="home_show_widgets_description">أدواتك وصفحاتها وبلاطة «إضافة أداة»، عندما يكون Open Headunit مشغّل الشاشة الرئيسية لديك</string>
+    <string name="home_show_widgets_description">أدواتك وصفحاتها وبلاطة «إضافة أداة»، عندما يكون Kemudi مشغّل الشاشة الرئيسية لديك</string>
     <string name="home_surface_opacity">شفافية اللوحات</string>
     <string name="home_surface_opacity_description">خفّض القيمة لتظهر صورة الخلفية عبر لوحات الشاشة الرئيسية وأزرارها.</string>
     <string name="home_show_clock">التاريخ والوقت على الشاشة الرئيسية</string>
@@ -1823,12 +1823,12 @@
     <string name="home_widget_fallback_title">أداة</string>
     <!-- Onboarding wizard: car launcher step -->
     <string name="onb_launcher_title">مشغل السيارة</string>
-    <string name="onb_launcher_help">يمكن أن يكون Open Headunit الشاشة الرئيسية للجهاز، فيظهر عند تشغيله وعند الضغط على زر Home.</string>
+    <string name="onb_launcher_help">يمكن أن يكون Kemudi الشاشة الرئيسية للجهاز، فيظهر عند تشغيله وعند الضغط على زر Home.</string>
     <string name="onb_launcher_warning">الشاشة الرئيسية لديك اليوم هي عادة مكان التحكم بالتكييف والراديو وكاميرا الرجوع. فعّل هذا فقط إذا كانت هناك طريقة أخرى لفتحها.</string>
     <string name="onb_launcher_default_home">تعيين كتطبيق الصفحة الرئيسية الافتراضي</string>
-    <string name="onb_launcher_default_home_active">Open Headunit هو تطبيق الصفحة الرئيسية الافتراضي</string>
-    <string name="onb_launcher_reopen_note">لا ينطبق خيار \"إعادة الفتح عند إعادة الاتصال\" عندما يكون Open Headunit تطبيق الصفحة الرئيسية، لأن الوحدة تعود إليه أصلًا. يعمل مجددًا إذا أوقفت مشغل السيارة.</string>
-    <string name="onb_summary_launcher_home">المشغل: Open Headunit هو تطبيق الصفحة الرئيسية</string>
+    <string name="onb_launcher_default_home_active">Kemudi هو تطبيق الصفحة الرئيسية الافتراضي</string>
+    <string name="onb_launcher_reopen_note">لا ينطبق خيار \"إعادة الفتح عند إعادة الاتصال\" عندما يكون Kemudi تطبيق الصفحة الرئيسية، لأن الوحدة تعود إليه أصلًا. يعمل مجددًا إذا أوقفت مشغل السيارة.</string>
+    <string name="onb_summary_launcher_home">المشغل: Kemudi هو تطبيق الصفحة الرئيسية</string>
     <string name="onb_summary_launcher_registered">المشغل: مسجل كتطبيق الصفحة الرئيسية</string>
     <string name="dpi_pane_map_and_media">الخريطة والوسائط</string>
     <string name="dpi_pane_one_app">تطبيق واحد</string>
@@ -1868,20 +1868,20 @@
     <string name="bt_manufacturer_devices_title">الأجهزة المقترنة عبر الوحدة الرئيسية</string>
     <string name="connection_issue_banner_wifi_direct_stuck">Wi-Fi Direct معطّل على هذه الوحدة، ولا يحرّره إلا إعادة تشغيل Wi-Fi. انقر لإعادة تشغيل Wi-Fi.</string>
     <string name="hct_aa_bluetooth_busy">Bluetooth مشغول. لن يعيد Android Auto تشغيل مكالمة أو اتصال نشط.</string>
-    <string name="hct_aa_handoff_unavailable">لم توفّر الوحدة الرئيسية اتصال Android Auto. أوقف Open Headunit هذه المحاولة.</string>
+    <string name="hct_aa_handoff_unavailable">لم توفّر الوحدة الرئيسية اتصال Android Auto. أوقف Kemudi هذه المحاولة.</string>
     <string name="hct_aa_no_paired_phone">لم يُعثر على هاتف محفوظ في قائمة Bluetooth بالوحدة الرئيسية. اقرن هاتفك من تطبيق Bluetooth في الوحدة الرئيسية، ثم اختره هنا.</string>
     <string name="hct_aa_selection_pending">ما زال اتصال الهاتف السابق قيد المعالجة. لم يحلّ هذا الاختيار محله.</string>
     <string name="hct_aa_waiting_existing_bluetooth">Bluetooth متصل بالفعل. بانتظار أن تفتح الوحدة الرئيسية Android Auto. لن يُعاد تشغيل الاتصال الحالي.</string>
-    <string name="hct_aa_wake_unconfirmed">لم تُكمل الوحدة الرئيسية اتصال Android Auto. اختر الهاتف مرة أخرى لإعادة المحاولة، أو أعد توصيله من إعدادات Bluetooth فيه. ما زال Open Headunit بانتظار Android Auto.</string>
+    <string name="hct_aa_wake_unconfirmed">لم تُكمل الوحدة الرئيسية اتصال Android Auto. اختر الهاتف مرة أخرى لإعادة المحاولة، أو أعد توصيله من إعدادات Bluetooth فيه. ما زال Kemudi بانتظار Android Auto.</string>
     <string name="wifi_restart_failed">تعذّرت إعادة تشغيل Wi-Fi. أوقفه وشغّله من هنا.</string>
     <string name="wifi_restart_running">جارٍ إعادة تشغيل Wi-Fi…</string>
     <string name="hct_aa_wake_not_sent">تغيّرت حالة الاتصال، لذا لم تبدأ إعادة اتصال الهاتف. أعد المحاولة بعد انتهاء نشاط الاتصال الحالي.</string>
-    <string name="wifi_scan_adb_usb">Android 8–10\n1. اتبع تعليمات التشغيل عبر الكمبيوتر/USB في Shizuku.\n2. ارجع إلى هنا واسمح لـ Open Headunit.\n\nيمكن لأجهزة FYT المدعومة أيضًا استخدام «تشغيل Shizuku على جهاز FYT هذا» أعلاه.</string>
-    <string name="wifi_scan_adb_wireless">Android 11 أو أحدث\n1. افتح Shizuku واتبع خطوات الاقتران والتشغيل عبر التصحيح اللاسلكي.\n2. ارجع إلى هنا واسمح لـ Open Headunit.\n\nقد يتطلب الاقتران اتصال Wi-Fi. أكمل الإعداد قبل توصيل Android Auto. إذا لم يتوفر التصحيح اللاسلكي، فاتبع تعليمات الكمبيوتر/USB في Shizuku.</string>
-    <string name="wifi_scan_authorize">السماح لـ Open Headunit</string>
-    <string name="wifi_scan_common_help">1. ثبّت Shizuku.\n2. شغّل خدمته بطريقة FYT أو طريقة الأجهزة العامة أدناه.\n3. اسمح لـ Open Headunit على هذه الشاشة.</string>
+    <string name="wifi_scan_adb_usb">Android 8–10\n1. اتبع تعليمات التشغيل عبر الكمبيوتر/USB في Shizuku.\n2. ارجع إلى هنا واسمح لـ Kemudi.\n\nيمكن لأجهزة FYT المدعومة أيضًا استخدام «تشغيل Shizuku على جهاز FYT هذا» أعلاه.</string>
+    <string name="wifi_scan_adb_wireless">Android 11 أو أحدث\n1. افتح Shizuku واتبع خطوات الاقتران والتشغيل عبر التصحيح اللاسلكي.\n2. ارجع إلى هنا واسمح لـ Kemudi.\n\nقد يتطلب الاقتران اتصال Wi-Fi. أكمل الإعداد قبل توصيل Android Auto. إذا لم يتوفر التصحيح اللاسلكي، فاتبع تعليمات الكمبيوتر/USB في Shizuku.</string>
+    <string name="wifi_scan_authorize">السماح لـ Kemudi</string>
+    <string name="wifi_scan_common_help">1. ثبّت Shizuku.\n2. شغّل خدمته بطريقة FYT أو طريقة الأجهزة العامة أدناه.\n3. اسمح لـ Kemudi على هذه الشاشة.</string>
     <string name="wifi_scan_continue">متابعة</string>
-    <string name="wifi_scan_detail_allowed">وصول Open Headunit: مسموح</string>
+    <string name="wifi_scan_detail_allowed">وصول Kemudi: مسموح</string>
     <string name="wifi_scan_detail_debugging_off">تصحيح USB: متوقف</string>
     <string name="wifi_scan_detail_debugging_on">تصحيح USB: مفعّل</string>
     <string name="wifi_scan_detail_fyt_available">تشغيل FYT: متاح</string>
@@ -1891,20 +1891,20 @@
     <string name="wifi_scan_detail_fyt_running">تشغيل FYT: غير مطلوب، Shizuku يعمل بالفعل</string>
     <string name="wifi_scan_detail_fyt_unavailable">تشغيل FYT: غير متاح على هذا الجهاز أو إصدار Android</string>
     <string name="wifi_scan_detail_installed">تطبيق Shizuku: مثبّت</string>
-    <string name="wifi_scan_detail_not_allowed">وصول Open Headunit: غير مسموح</string>
+    <string name="wifi_scan_detail_not_allowed">وصول Kemudi: غير مسموح</string>
     <string name="wifi_scan_detail_not_installed">تطبيق Shizuku: غير مثبّت</string>
-    <string name="wifi_scan_detail_permission_unknown">وصول Open Headunit: تحقق بعد تشغيل Shizuku</string>
+    <string name="wifi_scan_detail_permission_unknown">وصول Kemudi: تحقق بعد تشغيل Shizuku</string>
     <string name="wifi_scan_detail_running">خدمة Shizuku: تعمل</string>
     <string name="wifi_scan_detail_stopped">خدمة Shizuku: لا تعمل</string>
     <string name="wifi_scan_developer_settings">فتح إعدادات التصحيح</string>
     <string name="wifi_scan_done">تم</string>
     <string name="wifi_scan_enable">الإيقاف المؤقت أثناء الاتصالات اللاسلكية</string>
     <string name="wifi_scan_explanation">يوقف عمليات البحث التلقائي عن Wi-Fi مؤقتًا أثناء اتصال Native اللاسلكي. يُسلَّم التحكم عند انتهاء الاتصال.\n\nيتطلب Shizuku. تُطبَّق تغييرات الإعداد فورًا.</string>
-    <string name="wifi_scan_fyt_adb_owned">ADB اللاسلكي: يديره Open Headunit · أغلقه بالزر أدناه</string>
-    <string name="wifi_scan_fyt_adb_unowned">ADB اللاسلكي: لا توجد جلسة يديرها Open Headunit</string>
+    <string name="wifi_scan_fyt_adb_owned">ADB اللاسلكي: يديره Kemudi · أغلقه بالزر أدناه</string>
+    <string name="wifi_scan_fyt_adb_unowned">ADB اللاسلكي: لا توجد جلسة يديرها Kemudi</string>
     <string name="wifi_scan_fyt_authorize">جارٍ البدء… اقبل مطالبة تفويض التصحيح على هذا الجهاز إذا ظهرت.</string>
     <string name="wifi_scan_fyt_close_help">إغلاق ADB اللاسلكي\n• يستعيد عمليات البحث عن Wi-Fi أولًا. إذا فشلت الاستعادة، يبقى ADB مفتوحًا للاسترداد.\n• قد يوقف Shizuku أو يقطع تصحيح USB.\n• يعطّل تشغيل FYT التلقائي عند الاتصال. استخدم زر تشغيل FYT لتفعيله مرة أخرى.\n\nيكون الزر معطّلًا عندما لا يملك هذا التطبيق جلسة ADB لإغلاقها.</string>
-    <string name="wifi_scan_fyt_confirm">تشغيل Shizuku على جهاز FYT هذا.\n\n• يفتح ADB اللاسلكي إلى أن تنقر على «إغلاق ADB اللاسلكي».\n• اقبل مطالبة تفويض التصحيح إذا ظهرت.\n• يُغلق هنا فقط ADB الذي فتحه Open Headunit. تبقى إعدادات ADB الحالية كما هي. استخدم شبكة موثوقة.\n\nبعد الإعداد، إذا كان هذا الخيار مفعّلًا وShizuku متوقفًا، تُجرى محاولة التشغيل مرة واحدة لكل اتصال Native لاسلكي. قد يطلب Android تفويض التصحيح مرة أخرى.</string>
+    <string name="wifi_scan_fyt_confirm">تشغيل Shizuku على جهاز FYT هذا.\n\n• يفتح ADB اللاسلكي إلى أن تنقر على «إغلاق ADB اللاسلكي».\n• اقبل مطالبة تفويض التصحيح إذا ظهرت.\n• يُغلق هنا فقط ADB الذي فتحه Kemudi. تبقى إعدادات ADB الحالية كما هي. استخدم شبكة موثوقة.\n\nبعد الإعداد، إذا كان هذا الخيار مفعّلًا وShizuku متوقفًا، تُجرى محاولة التشغيل مرة واحدة لكل اتصال Native لاسلكي. قد يطلب Android تفويض التصحيح مرة أخرى.</string>
     <string name="wifi_scan_fyt_failed">تعذّر تشغيل Shizuku. اتبع تعليمات التشغيل في Shizuku.</string>
     <string name="wifi_scan_fyt_failed_at">فشل إعداد Shizuku عند: %1$s</string>
     <string name="wifi_scan_fyt_finished">تم تشغيل Shizuku. اسمح بالوصول للمتابعة.</string>
@@ -1912,8 +1912,8 @@
     <string name="wifi_scan_fyt_manual_setup">لم يكتمل تشغيل ADB المؤقت أو Shizuku على هذا البرنامج الثابت. فعّل تصحيح USB في إعدادات المطوّر وأعد المحاولة. اقبل مطالبة تفويض التصحيح إذا ظهرت. إذا استمر الفشل، فاتبع تعليمات التشغيل في تطبيق Shizuku.</string>
     <string name="wifi_scan_fyt_recovery">لم يكتمل تنظيف ADB. انقر على «إغلاق ADB اللاسلكي» لإعادة المحاولة. إذا فشل ذلك، فأوقف التصحيح من إعدادات النظام أو أعد تشغيل الجهاز.</string>
     <string name="wifi_scan_fyt_restore">إغلاق ADB اللاسلكي</string>
-    <string name="wifi_scan_fyt_restore_scans">تعذّرت استعادة إعدادات البحث عن Wi-Fi، لذا بقي ADB اللاسلكي مفتوحًا. أبقِ Shizuku قيد التشغيل، واسمح لـ Open Headunit، ثم أعد المحاولة. يمكنك أيضًا استخدام إجراء استرداد Wi-Fi أعلاه.</string>
-    <string name="wifi_scan_fyt_restored">لم يعد ADB الذي فتحه Open Headunit نشطًا.</string>
+    <string name="wifi_scan_fyt_restore_scans">تعذّرت استعادة إعدادات البحث عن Wi-Fi، لذا بقي ADB اللاسلكي مفتوحًا. أبقِ Shizuku قيد التشغيل، واسمح لـ Kemudi، ثم أعد المحاولة. يمكنك أيضًا استخدام إجراء استرداد Wi-Fi أعلاه.</string>
+    <string name="wifi_scan_fyt_restored">لم يعد ADB الذي فتحه Kemudi نشطًا.</string>
     <string name="wifi_scan_fyt_stage_connect">اتصال ADB وموافقة التصحيح</string>
     <string name="wifi_scan_fyt_stage_open">جارٍ فتح ADB اللاسلكي</string>
     <string name="wifi_scan_fyt_stage_prepare">جارٍ التحقق من متطلبات التشغيل</string>
@@ -1929,12 +1929,12 @@
     <string name="wifi_scan_off">متوقف</string>
     <string name="wifi_scan_open_shizuku">فتح Shizuku</string>
     <string name="wifi_scan_other_help">إذا لم يتوفر تشغيل FYT، فاستخدم الطريقة أدناه لتشغيل Shizuku.</string>
-    <string name="wifi_scan_permission_explanation">تتيح موافقة Shizuku إيقاف عمليات البحث مؤقتًا وتحريرها بعد الاستخدام. وهي منفصلة عن أذونات الموقع والأجهزة القريبة في Android.\n\nانقر على «السماح لـ Open Headunit» ووافق في Shizuku.\nإذا منع رفض سابق ظهور المطالبة، فاسمح بالوصول في تطبيق Shizuku.</string>
+    <string name="wifi_scan_permission_explanation">تتيح موافقة Shizuku إيقاف عمليات البحث مؤقتًا وتحريرها بعد الاستخدام. وهي منفصلة عن أذونات الموقع والأجهزة القريبة في Android.\n\nانقر على «السماح لـ Kemudi» ووافق في Shizuku.\nإذا منع رفض سابق ظهور المطالبة، فاسمح بالوصول في تطبيق Shizuku.</string>
     <string name="wifi_scan_step">%1$d. %2$s</string>
     <string name="wifi_scan_step_done">%1$d. %2$s · تم</string>
     <string name="wifi_scan_step_install">تثبيت Shizuku</string>
     <string name="wifi_scan_step_start">تشغيل خدمة Shizuku</string>
-    <string name="wifi_scan_step_allow">السماح لـ Open Headunit في Shizuku</string>
+    <string name="wifi_scan_step_allow">السماح لـ Kemudi في Shizuku</string>
     <string name="wifi_scan_prepare">إعداد Shizuku</string>
     <string name="wifi_scan_recovery_notice">استعد إعداد Wi-Fi الذي تغيّر لآخر اتصال لك.</string>
     <string name="wifi_scan_restore_short">استعادة</string>
@@ -1951,7 +1951,7 @@
     <string name="wifi_scan_summary_failed">تعذّر تغيير إعداد البحث عن Wi-Fi</string>
     <string name="wifi_scan_summary_install">Shizuku غير مثبّت</string>
     <string name="wifi_scan_summary_native">يلزم وضع الاتصال Native</string>
-    <string name="wifi_scan_summary_permission">اسمح لـ Open Headunit في Shizuku</string>
+    <string name="wifi_scan_summary_permission">اسمح لـ Kemudi في Shizuku</string>
     <string name="wifi_scan_summary_recovery">يلزم استعادة إعداد Wi-Fi السابق</string>
     <string name="wifi_scan_summary_start">خدمة Shizuku لا تعمل</string>
     <string name="wifi_scan_summary_unsupported">غير مدعوم في إصدار Android هذا مع طريقة الاتصال هذه</string>
@@ -2005,7 +2005,7 @@
     <string name="esp32_relay_phase_failed">فشل: %1$s</string>
     <string name="usb_wireless_dongle_label">دونجل USB لاسلكي</string>
     <string name="usb_wireless_dongle_summary">عرض نصوص الاتصال اللاسلكي بدلاً من الكابل لاتصالات USB.</string>
-    <string name="usb_wireless_dongle_help">فعّل هذا الخيار إذا كنت تتصل عبر محول USB لاسلكي مثل AAWireless أو Carlinkit. لا يستطيع Open Headunit التمييز بين الدونجل والكابل، لذا يغيّر هذا الخيار تسميات الشاشة الرئيسية من سلكي إلى لاسلكي.</string>
+    <string name="usb_wireless_dongle_help">فعّل هذا الخيار إذا كنت تتصل عبر محول USB لاسلكي مثل AAWireless أو Carlinkit. لا يستطيع Kemudi التمييز بين الدونجل والكابل، لذا يغيّر هذا الخيار تسميات الشاشة الرئيسية من سلكي إلى لاسلكي.</string>
     <string name="home_subtitle_usb_dongle">لاسلكياً</string>
     <string name="home_action_connect_wireless_dongle">الاتصال لاسلكياً</string>
     <string name="home_wifi_not_connected">شبكة WiFi غير متصلة</string>
@@ -2033,7 +2033,7 @@
     <string name="device_specific_lynk_co_wifi_help">تم اختباره على Lynk &amp; Co 09 فقط.</string>
     <string name="device_specific_topway_audio_handback">استعادة السماعات من شاشة Topway</string>
     <string name="device_specific_topway_audio_handback_summary">يطلب السماعات من الجهاز عند العودة. أوقفه إذا عاد Android Auto للرئيسية.</string>
-    <string name="device_specific_topway_audio_handback_help">في أجهزة Topway، تبقي الشاشة الأصلية للسيارة السماعات بعد إغلاقها. عند التشغيل، يطلب Open Headunit من الجهاز إعادتها في كل مرة يظهر فيها Android Auto. بعض إصدارات البرنامج الثابت تفتح الشاشة الرئيسية عند هذا الطلب، فيغادر Android Auto الشاشة باستمرار. شغّل هذا الخيار فقط إذا بقي الصوت في السيارة بعد الشاشة الأصلية.</string>
+    <string name="device_specific_topway_audio_handback_help">في أجهزة Topway، تبقي الشاشة الأصلية للسيارة السماعات بعد إغلاقها. عند التشغيل، يطلب Kemudi من الجهاز إعادتها في كل مرة يظهر فيها Android Auto. بعض إصدارات البرنامج الثابت تفتح الشاشة الرئيسية عند هذا الطلب، فيغادر Android Auto الشاشة باستمرار. شغّل هذا الخيار فقط إذا بقي الصوت في السيارة بعد الشاشة الأصلية.</string>
     <string name="carplay_native_wireless_listening">لاسلكي: جاهز للاستقبال</string>
     <string name="carplay_native_wireless_connected">لاسلكي: متصل</string>
     <string name="carplay_native_wireless_bt_mac_hint">لاسلكي: عنوان Bluetooth MAC مخفي بواسطة Android — أدخل عنوان Bluetooth في الإعدادات</string>

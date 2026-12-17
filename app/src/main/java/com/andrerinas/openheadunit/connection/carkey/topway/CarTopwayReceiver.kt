@@ -110,7 +110,7 @@ class CarTopwayReceiver : CarKeyReceiver {
     private companion object {
         const val TWUTIL_CLASS = "android.tw.john.TWUtil"
         const val DEVICE = "/dev/tw"
-        const val HANDLER_TAG = "OpenHeadunitKeyRx"
+        const val HANDLER_TAG = "KemudiKeyRx"
         const val ROUTE = "carkey-topway"
     }
 }

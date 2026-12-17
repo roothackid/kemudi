@@ -83,8 +83,10 @@ data class UpdateInfo(
 
 object UpdateChecker {
     private const val TAG = "UpdateChecker"
-    private const val GITHUB_RELEASES_API = "https://api.github.com/repos/andreknieriem/open-headunit/releases?per_page=5"
-    const val GITHUB_RELEASES_WEB = "https://github.com/andreknieriem/open-headunit/releases"
+    // TODO(release blocker): point these at the real Kemudi repository. They must never point at the
+    // upstream project, or users would be offered upstream's APK, which has another package and signing key.
+    private const val GITHUB_RELEASES_API = "https://kemudi.invalid/releases?per_page=5"
+    const val GITHUB_RELEASES_WEB = "https://kemudi.invalid/releases"
 
     fun isPlayStoreInstallation(context: Context): Boolean {
         if (BuildConfig.FLAVOR == "playstore") return true
@@ -108,7 +110,7 @@ object UpdateChecker {
                 connectTimeout = 8000
                 readTimeout = 8000
                 requestMethod = "GET"
-                setRequestProperty("User-Agent", "OpenHeadunit-App")
+                setRequestProperty("User-Agent", "Kemudi-App")
                 setRequestProperty("Accept", "application/vnd.github.v3+json")
             }
             if (conn is HttpsURLConnection) {

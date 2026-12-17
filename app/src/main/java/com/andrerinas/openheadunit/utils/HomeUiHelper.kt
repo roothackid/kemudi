@@ -188,6 +188,9 @@ object HomeUiHelper {
         @ColorInt val self: Int,
         @ColorInt val monochrome: Int,
         @ColorInt val countdownRing: Int,
+        /** Kemudi's accent for the main button; what sits on it is [onAccent]. Not the connection's colour. */
+        @ColorInt val accent: Int,
+        @ColorInt val onAccent: Int,
         val surfaceOpacityPercent: Int = HomeSurfaceOpacityPolicy.DEFAULT
     ) {
         val isDark: Boolean get() = mode != Mode.DAY
@@ -232,6 +235,15 @@ object HomeUiHelper {
             self = color(R.color.home_self, R.color.home_extreme_self),
             monochrome = color(R.color.home_monochrome, R.color.home_extreme_monochrome),
             countdownRing = color(R.color.home_countdown_ring, R.color.home_extreme_countdown_ring),
+            accent = ContextCompat.getColor(context, when (mode) {
+                Mode.DAY -> R.color.home_accent_day
+                Mode.DARK -> R.color.home_accent_dark
+                Mode.EXTREME_DARK -> R.color.md_extreme_primary
+            }),
+            onAccent = ContextCompat.getColor(context, when (mode) {
+                Mode.DAY -> android.R.color.white
+                else -> R.color.home_on_accent_dark
+            }),
             surfaceOpacityPercent = surfaceOpacityPercent
         )
     }
@@ -651,9 +663,10 @@ object HomeUiHelper {
             icon?.clearColorFilter()
             listOf(kicker, title, subtitle, detail).forEach { it?.setTextColor(Color.WHITE) }
             action?.apply {
-                // White with a breath of the connection's color, so it belongs to the card.
+                // White with a breath of the connection's color, so it belongs to the card. The label
+                // and icon carry Kemudi's accent: a violet fill would sink into an orange or blue card.
                 background = pressable(blend(Color.WHITE, color, ACTION_TINT), ctaRadius, palette)
-                val labelColor = ColorUtils.darkenColor(color, 0.66f)
+                val labelColor = palette.accent
                 setTextColor(labelColor)
                 text = actionText(labelColor)
             }
@@ -679,17 +692,17 @@ object HomeUiHelper {
                 // An outline lights far fewer pixels than a filled button.
                 background = pressable(
                     palette.ripple,
-                    { shape(Color.TRANSPARENT, ctaRadius, palette.fill(color), dp(context, 2)) },
-                    { shape(palette.tilePressed, ctaRadius, palette.fill(color), dp(context, 2)) },
+                    { shape(Color.TRANSPARENT, ctaRadius, palette.fill(palette.accent), dp(context, 2)) },
+                    { shape(palette.tilePressed, ctaRadius, palette.fill(palette.accent), dp(context, 2)) },
                     // A see-through button would hide its own ripple without a mask.
                     mask = { rounded(Color.WHITE, ctaRadius) }
                 )
-                setTextColor(color)
-                text = actionText(color)
+                setTextColor(palette.accent)
+                text = actionText(palette.accent)
             } else {
-                background = pressable(color, ctaRadius, palette)
-                setTextColor(readableOn(color))
-                text = actionText(readableOn(color))
+                background = pressable(palette.accent, ctaRadius, palette)
+                setTextColor(palette.onAccent)
+                text = actionText(palette.onAccent)
             }
         }
         cancel?.apply {

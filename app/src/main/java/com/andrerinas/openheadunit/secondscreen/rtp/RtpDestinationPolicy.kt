@@ -55,7 +55,7 @@ object RtpDestinationPolicy {
         return listOf(
             "v=0",
             "o=- 0 0 IN IP4 $ip",
-            "s=Open Headunit second screen",
+            "s=Kemudi second screen",
             "c=IN IP4 $ip",
             "t=0 0",
             "m=video $port RTP/AVP 96",

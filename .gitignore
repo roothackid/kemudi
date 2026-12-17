@@ -82,3 +82,10 @@ deploy_old_tablet.sh
 .antigravitycli
 .agents
 dev-note8.ps1
+
+# Kemudi: signing material must never be committed
+*.jks
+*.keystore
+key.properties
+secrets.properties
+headunit-release-key.jks

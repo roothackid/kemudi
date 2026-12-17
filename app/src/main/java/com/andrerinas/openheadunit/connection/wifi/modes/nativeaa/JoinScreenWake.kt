@@ -67,6 +67,6 @@ internal class JoinScreenWake(private val context: Context) {
     private fun newLock(): PowerManager.WakeLock =
         (context.getSystemService(Context.POWER_SERVICE) as PowerManager).newWakeLock(
             PowerManager.SCREEN_DIM_WAKE_LOCK or PowerManager.ACQUIRE_CAUSES_WAKEUP or PowerManager.ON_AFTER_RELEASE,
-            "OpenHeadunit:NativeJoin"
+            "Kemudi:NativeJoin"
         ).apply { setReferenceCounted(false) }
 }
