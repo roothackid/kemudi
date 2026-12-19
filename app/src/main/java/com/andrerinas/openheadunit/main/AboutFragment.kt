@@ -30,7 +30,7 @@ class AboutFragment : Fragment() {
 
         val copyrightText = view.findViewById<TextView>(R.id.copyright_text)
         val currentYear = Calendar.getInstance().get(Calendar.YEAR)
-        copyrightText.text = getString(R.string.copyright, currentYear)
+        copyrightText.text = getString(R.string.copyright, currentYear) + "\n" + getString(R.string.copyright_kemudi)
 
         val contentText = view.findViewById<TextView>(R.id.about_content_text)
         

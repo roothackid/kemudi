@@ -1122,6 +1122,8 @@
     <string name="about_title">About Kemudi</string>
     <string name="about_carplay_credit" translatable="false">CarPlay support is based on LIVI by Lasse Heitgres (https://github.com/f-io/LIVI)</string>
     <string name="copyright">© 2025-%d André Rinas</string>
+    <!-- Kemudi's own notice, shown under the upstream one above, which stays (AGPL). -->
+    <string name="copyright_kemudi" translatable="false">Kemudi changes © 2026 PT. Garuda Sakha Technology</string>
 
     <!-- Safety Disclaimer -->
     <string name="disclaimer_title">Safety &amp; Liability</string>
