@@ -1,9 +1,9 @@
 # Privacy Policy for Kemudi
 
 > **DRAFT. Not reviewed, not ready to publish.**
-> The statements about data below were carried over from the upstream project's policy. They have **not** been checked against the code of this version. The contact email and the date are still placeholders. A privacy policy is a legal statement by the publisher, so the owner of the project must verify every line and fill in the blanks before any release or store listing.
+> The statements about data below were carried over from the upstream project's policy. They have **not** been checked against the code of this version. A privacy policy is a legal statement by the publisher, so the owner of the project must verify every line before any release or store listing.
 
-**Last updated:** [DATE]
+**Last updated:** 2026-12-20
 
 This policy applies to the Android application **Kemudi**, published by **PT. Garuda Sakha Technology** ("we", "us").
 
@@ -12,7 +12,8 @@ This policy applies to the Android application **Kemudi**, published by **PT. Ga
 - **Application name:** Kemudi
 - **Package name:** `app.kemudi.receiver` (provisional)
 - **Publisher:** PT. Garuda Sakha Technology
-- **Contact email:** [CONTACT EMAIL]
+- **Contact email:** admin@garudatechnology.com
+- **WhatsApp:** +6289520043000
 - **Source code:** https://github.com/roothackid/kemudi
 
 ## 2. Personal data (to verify)
@@ -44,4 +45,7 @@ We will publish changes to this policy with a new "Last updated" date.
 
 ## 7. Contact
 
-PT. Garuda Sakha Technology, [CONTACT EMAIL]
+PT. Garuda Sakha Technology
+
+- Email: admin@garudatechnology.com
+- WhatsApp: +6289520043000
