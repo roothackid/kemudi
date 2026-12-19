@@ -58,8 +58,19 @@
                 android:gravity="center"
                 android:textAppearance="?attr/textAppearanceBodyMedium"
                 android:textColor="?attr/colorOnSurfaceVariant"
-                android:layout_marginTop="8dp"
-                android:layout_marginBottom="24dp"/>
+                android:layout_marginTop="8dp"/>
+
+            <!-- Kemudi: the AGPL notices, upstream's copyright line included, live behind this
+                 button. It has to stay prominent (AGPL v3, "Appropriate Legal Notices"). -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/legal_notices_button"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="16dp"
+                android:text="@string/legal_notices_title"
+                android:textColor="@color/md_primary"/>
 
             <com.google.android.material.card.MaterialCardView
                 android:layout_width="match_parent"

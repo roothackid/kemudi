@@ -980,6 +980,8 @@
     <string name="download_apk">Unduh APK</string>
     <string name="about_title">Tentang Kemudi</string>
     <string name="copyright">© 2025-%d André Rinas</string>
+    <string name="legal_notices_title">Hak cipta &amp; lisensi</string>
+    <string name="legal_notices_body">Kemudi adalah perangkat lunak bebas di bawah GNU Affero General Public License v3. Tidak ada jaminan apa pun, sejauh diizinkan hukum. Anda boleh membagikan dan mengubahnya menurut ketentuan lisensi tersebut. Teks lisensi lengkap ada di bagian bawah layar Tentang.</string>
 
     <!-- Safety Disclaimer -->
     <string name="disclaimer_title">Keselamatan &amp; Tanggung Jawab</string>

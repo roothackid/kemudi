@@ -1122,8 +1122,11 @@
     <string name="about_title">About Kemudi</string>
     <string name="about_carplay_credit" translatable="false">CarPlay support is based on LIVI by Lasse Heitgres (https://github.com/f-io/LIVI)</string>
     <string name="copyright">© 2025-%d André Rinas</string>
-    <!-- Kemudi's own notice, shown under the upstream one above, which stays (AGPL). -->
+    <!-- Kemudi's own notice, shown on the About screen. The upstream one above is in the
+         copyright and licence dialog opened from there; it must not be removed (AGPL). -->
     <string name="copyright_kemudi" translatable="false">Kemudi changes © 2026 PT. Garuda Sakha Technology</string>
+    <string name="legal_notices_title">Copyright &amp; licence</string>
+    <string name="legal_notices_body">Kemudi is free software under the GNU Affero General Public License v3. It comes with no warranty, to the extent the law allows. You may share and change it under the terms of that licence. The full licence text is at the bottom of the About screen.</string>
 
     <!-- Safety Disclaimer -->
     <string name="disclaimer_title">Safety &amp; Liability</string>

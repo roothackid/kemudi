@@ -12,6 +12,7 @@ import androidx.fragment.app.Fragment
 import androidx.navigation.fragment.findNavController
 import com.andrerinas.openheadunit.R
 import com.google.android.material.appbar.MaterialToolbar
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import java.util.Calendar
 
 class AboutFragment : Fragment() {
@@ -30,7 +31,19 @@ class AboutFragment : Fragment() {
 
         val copyrightText = view.findViewById<TextView>(R.id.copyright_text)
         val currentYear = Calendar.getInstance().get(Calendar.YEAR)
-        copyrightText.text = getString(R.string.copyright, currentYear) + "\n" + getString(R.string.copyright_kemudi)
+        copyrightText.text = getString(R.string.copyright_kemudi)
+
+        view.findViewById<View>(R.id.legal_notices_button).setOnClickListener {
+            val notices = listOf(
+                getString(R.string.copyright, currentYear),
+                getString(R.string.copyright_kemudi),
+            ).joinToString("\n")
+            MaterialAlertDialogBuilder(requireContext(), R.style.DarkAlertDialog)
+                .setTitle(R.string.legal_notices_title)
+                .setMessage(notices + "\n\n" + getString(R.string.legal_notices_body))
+                .setPositiveButton(android.R.string.ok, null)
+                .show()
+        }
 
         val contentText = view.findViewById<TextView>(R.id.about_content_text)
         
